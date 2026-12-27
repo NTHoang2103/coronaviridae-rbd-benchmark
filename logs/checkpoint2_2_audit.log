@@ -1,0 +1,21 @@
+2026-12-25 16:28:42,654 | INFO | Scanned raw directory: data\raw
+2026-12-25 16:28:42,654 | INFO | Observed raw files (excluding ignored markers): 14
+2026-12-25 16:28:42,654 | INFO | Manifest rows audited (data\raw\source_manifest.csv): 14
+2026-12-25 16:28:42,655 | INFO | Audit clean: True
+2026-12-25 16:32:02,981 | INFO | Scanned raw directory: data\raw
+2026-12-25 16:32:02,981 | INFO | Observed raw files (excluding ignored markers): 14
+2026-12-25 16:32:02,981 | INFO | Manifest rows audited (data\raw\source_manifest.csv): 9
+2026-12-25 16:32:02,981 | ERROR | Untracked on disk (5): SRC-W08_20261225/10.1016_j.cell.2024.12.031.html, SRC-W09_20261225/10.1016_j.cell.2024.12.032.html, SRC-W10_20261225/10.1016_j.cell.2025.01.042.html, SRC-W14_20261225/10.1016_j.chom.2014.08.009.html, SRC-W16_20261225/10.1016_j.bsheal.2024.09.002.html
+2026-12-25 16:32:02,981 | INFO | Audit clean: False
+2026-12-25 16:32:17,203 | INFO | Scanned raw directory: data\raw
+2026-12-25 16:32:17,204 | INFO | Observed raw files (excluding ignored markers): 9
+2026-12-25 16:32:17,204 | INFO | Manifest rows audited (data\raw\source_manifest.csv): 9
+2026-12-25 16:32:17,204 | INFO | Audit clean: True
+2026-12-25 16:34:01,156 | INFO | Scanned raw directory: data\raw
+2026-12-25 16:34:01,156 | INFO | Observed raw files (excluding ignored markers): 9
+2026-12-25 16:34:01,156 | INFO | Manifest rows audited (data\raw\source_manifest.csv): 9
+2026-12-25 16:34:01,156 | INFO | Audit clean: True
+2026-12-25 17:24:51,234 | INFO | Scanned raw directory: data\raw
+2026-12-25 17:24:51,235 | INFO | Observed raw files (excluding ignored markers): 26
+2026-12-25 17:24:51,235 | INFO | Manifest rows audited (data\raw\source_manifest.csv): 26
+2026-12-25 17:24:51,235 | INFO | Audit clean: True

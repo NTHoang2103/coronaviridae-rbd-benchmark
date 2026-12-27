@@ -1,0 +1,169 @@
+{
+  "dataset_version": "v1.0",
+  "total_wetlab_measurements": 461,
+  "measurements_linked_to_unique_rbd": 451,
+  "measurements_without_unique_rbd_empty_seq_review": 10,
+  "measurements_by_receptor": {
+    "hACE2": 274,
+    "hDPP4": 187
+  },
+  "measurements_by_assay_category": {
+    "biochemical_binding": 86,
+    "functional_entry": 375
+  },
+  "measurements_by_assay_method": {
+    "BLI": 16,
+    "SPR": 5,
+    "VSV_pseudotype": 366,
+    "co_IP": 3,
+    "flow_cytometry": 12,
+    "lentivirus_pseudotype": 4,
+    "live_virus": 5,
+    "pull_down": 4,
+    "yeast_display": 46
+  },
+  "measurements_by_reported_call": {
+    "0": 298,
+    "1": 137,
+    "NA": 4,
+    "WEAK": 22
+  },
+  "measurements_trypsin_treated": 146,
+  "measurements_non_trypsin": 315,
+  "unique_rbds_reconciled_total": 98,
+  "unique_rbds_by_sequence_status": {
+    "ACCEPTED": 83,
+    "QUARANTINED": 2,
+    "REVIEW": 13
+  },
+  "accepted_unique_rbds_total": 83,
+  "accepted_strict_consensus_hACE2": {
+    "0": 30,
+    "1": 10,
+    "CONFLICT": 43
+  },
+  "accepted_strict_consensus_hDPP4": {
+    "0": 67,
+    "1": 9,
+    "CONFLICT": 3,
+    "NA": 4
+  },
+  "accepted_label_pairs_hACE2_slash_hDPP4": {
+    "0/0": 24,
+    "0/1": 2,
+    "0/CONFLICT": 1,
+    "0/NA": 3,
+    "1/0": 8,
+    "1/CONFLICT": 1,
+    "1/NA": 1,
+    "CONFLICT/0": 35,
+    "CONFLICT/1": 7,
+    "CONFLICT/CONFLICT": 1
+  },
+  "accepted_by_anchor_hACE2": {
+    "ALPHA_NL63": {
+      "0": 1,
+      "1": 1
+    },
+    "MERBECO_MERS": {
+      "0": 13,
+      "1": 1,
+      "CONFLICT": 31
+    },
+    "SARBECO_CLADE1A_SARS1": {
+      "0": 16,
+      "1": 7,
+      "CONFLICT": 11
+    },
+    "SARBECO_CLADE1B_SARS2": {
+      "1": 1,
+      "CONFLICT": 1
+    }
+  },
+  "accepted_by_anchor_hDPP4": {
+    "ALPHA_NL63": {
+      "0": 1,
+      "NA": 1
+    },
+    "MERBECO_MERS": {
+      "0": 34,
+      "1": 9,
+      "NA": 2
+    },
+    "SARBECO_CLADE1A_SARS1": {
+      "0": 31,
+      "CONFLICT": 2,
+      "NA": 1
+    },
+    "SARBECO_CLADE1B_SARS2": {
+      "0": 1,
+      "CONFLICT": 1
+    }
+  },
+  "accepted_stratified_hACE2": {
+    "biochemical_only": {
+      "0": 31,
+      "1": 10,
+      "CONFLICT": 1,
+      "NA": 41
+    },
+    "functional_entry_only": {
+      "0": 28,
+      "1": 11,
+      "CONFLICT": 42,
+      "NA": 2
+    },
+    "untreated_diagnostic_only": {
+      "0": 68,
+      "1": 10,
+      "CONFLICT": 5
+    }
+  },
+  "accepted_stratified_hDPP4": {
+    "biochemical_only": {
+      "0": 9,
+      "1": 3,
+      "NA": 71
+    },
+    "functional_entry_only": {
+      "0": 63,
+      "1": 9,
+      "CONFLICT": 3,
+      "NA": 8
+    },
+    "untreated_diagnostic_only": {
+      "0": 68,
+      "1": 9,
+      "CONFLICT": 1,
+      "NA": 5
+    }
+  },
+  "accepted_conflict_causes_hACE2": {
+    "cross_assay_category_disagreement": 2,
+    "trypsin_dependent_discrepancy": 38,
+    "weak_or_ambiguous_call_without_trypsin": 1,
+    "within_category_condition_disagreement": 2
+  },
+  "accepted_conflict_causes_hDPP4": {
+    "trypsin_dependent_discrepancy": 2,
+    "weak_or_ambiguous_call_without_trypsin": 1
+  },
+  "accepted_with_strict_binary_hACE2": 40,
+  "accepted_with_strict_binary_hDPP4": 76,
+  "accepted_with_any_strict_binary_label": 82,
+  "accepted_with_both_na": 0,
+  "review_records_total": 65,
+  "review_records_by_category": {
+    "label_conflict_hACE2": 43,
+    "label_conflict_hDPP4": 3,
+    "sequence_coordinate_or_qc_review": 13,
+    "sequence_missing_sequence": 6
+  },
+  "excluded_records_total": 102,
+  "excluded_records_by_rule": {
+    "DEC-04": 81,
+    "DEC-05": 1,
+    "DEC-07": 18,
+    "DEC-10": 2
+  }
+}

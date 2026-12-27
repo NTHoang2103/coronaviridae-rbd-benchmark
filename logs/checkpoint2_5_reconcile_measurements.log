@@ -1,0 +1,5 @@
+2026-12-26 16:56:31,162 | INFO | Checkpoint 2.5 wet-lab reconciliation complete (v1.0).
+2026-12-26 16:56:31,163 | INFO | Measurements: 461 total (451 linked to unique_rbd_sequence_id, 10 unlinked empty-seq REVIEW)
+2026-12-26 16:56:31,163 | INFO | ACCEPTED unique RBDs (83) strict consensus -> hACE2: {'0': 30, '1': 10, 'CONFLICT': 43} | hDPP4: {'0': 67, '1': 9, 'CONFLICT': 3, 'NA': 4}
+2026-12-26 16:56:31,163 | INFO | ACCEPTED conflict causes -> hACE2: {'cross_assay_category_disagreement': 2, 'trypsin_dependent_discrepancy': 38, 'weak_or_ambiguous_call_without_trypsin': 1, 'within_category_condition_disagreement': 2} | hDPP4: {'trypsin_dependent_discrepancy': 2, 'weak_or_ambiguous_call_without_trypsin': 1}
+2026-12-26 16:56:31,163 | INFO | Governance routing -> review_records: 65 ({'label_conflict_hACE2': 43, 'label_conflict_hDPP4': 3, 'sequence_coordinate_or_qc_review': 13, 'sequence_missing_sequence': 6}) | excluded_records: 102 ({'DEC-04': 81, 'DEC-05': 1, 'DEC-07': 18, 'DEC-10': 2})

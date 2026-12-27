@@ -1,0 +1,3 @@
+2026-12-26 16:19:34,051 | INFO | Checkpoint 2.4 sequence QC & duplicate mapping complete (v1.0).
+2026-12-26 16:19:34,051 | INFO | Records: 177 | Status: {'ACCEPTED': 156, 'QUARANTINED': 2, 'REVIEW': 19} | Mapped to duplicate_mapping: 171 | Empty-seq REVIEW: 6
+2026-12-26 16:19:34,051 | INFO | Unique RBDs -> total: 98 (ACCEPTED: 83, REVIEW: 13, QUARANTINED: 2) | Duplicate clusters (n>=2): 42

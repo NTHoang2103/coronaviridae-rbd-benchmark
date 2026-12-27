@@ -1,0 +1,5 @@
+source_id,source_doi,source_pmid,pmcid,url,reason,license_note
+SRC-W01,10.1038/s41586-022-04464-z,35114688,PMC8967715,https://github.com/jbloomlab/SARSr-CoV_homolog_survey,Pinned commit has no root LICENSE/COPYING file.,VERIFY_LICENSE_AT_COMMIT
+SRC-W05,10.1038/s41586-022-04532-4,35172317,,https://doi.org/10.1038/s41586-022-04532-4,Published source data are unavailable through PMC/Nature endpoints.,Springer Nature TDM
+SRC-W06,10.1038/s41559-021-01407-1,33649547,,https://doi.org/10.1038/s41559-021-01407-1,Published Nature source data remain unavailable; preprint fallback is present.,Springer Nature TDM
+SRC-W07,10.1038/s41586-020-2180-5,32225176,,https://doi.org/10.1038/s41586-020-2180-5,Published Nature PDF/source data remain unavailable; preprint fallback is present.,Springer Nature TDM

@@ -1,0 +1,11 @@
+# Optional full environment adding PyTorch + HuggingFace safetensors for re-extracting
+# frozen pLM embeddings (src/benchmark/extract_plm_embeddings.py) from HuggingFace Hub.
+# Note: Phases 3-6 can be reproduced completely on CPU using requirements-core.txt alone
+# from the verified locked archives in data/embeddings/*_v1.1.npz.
+-r requirements-core.txt
+# Install PyTorch wheel appropriate for your CUDA/CPU platform (pinned local run: torch==2.5.1+cu121)
+torch==2.5.1
+transformers==5.3.0
+safetensors==0.7.0
+sentencepiece==0.2.1
+protobuf==6.33.6

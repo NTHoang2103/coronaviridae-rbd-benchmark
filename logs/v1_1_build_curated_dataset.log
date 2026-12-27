@@ -1,0 +1,4 @@
+2026-12-26 17:17:30,967 | INFO | Checkpoint 2.6 curated benchmark build complete (v1.1).
+2026-12-26 17:17:30,967 | INFO | Benchmark unique RBDs: 87 (from 88 ACCEPTED unique sequences; held out 1 with 0 strict binary labels)
+2026-12-26 17:17:30,968 | INFO | Benchmark labels -> hACE2: {'0': 32, '1': 15, 'CONFLICT': 40} | hDPP4: {'0': 67, '1': 9, 'CONFLICT': 2, 'NA': 9} | strict binary counts: {'hACE2_binary_total': 47, 'hACE2_positive': 15, 'hACE2_negative': 32, 'hDPP4_binary_total': 76, 'hDPP4_positive': 9, 'hDPP4_negative': 67, 'both_receptors_binary': 36}
+2026-12-26 17:17:30,968 | INFO | Gate 2 automated checks all passed: True

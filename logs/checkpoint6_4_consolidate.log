@@ -1,0 +1,2 @@
+2026-12-27 00:30:05,308 | INFO | Checkpoint 6.4 complete in 8.04s: 9581 canonical rows, 763 stat tests (189 FDR<0.05), 2 figures.
+2026-12-27 00:31:01,617 | INFO | Checkpoint 6.4 complete in 7.23s: 9581 canonical rows, 763 stat tests (189 FDR<0.05), 2 figures.

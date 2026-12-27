@@ -1,0 +1,259 @@
+2026-12-25 16:26:34,605 | INFO | Scope: all; source specs: 34
+2026-12-25 16:26:34,605 | INFO | DRY-RUN: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=YP_009724390.1&rettype=fasta&retmode=text -> DB-01_20261225/SARS-CoV-2_Wuhan-Hu-1_YP_009724390.1.fasta
+2026-12-25 16:26:34,605 | INFO | DRY-RUN: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_828851.1&rettype=fasta&retmode=text -> DB-01_20261225/SARS-CoV-1_Tor2_NP_828851.1.fasta
+2026-12-25 16:26:34,605 | INFO | DRY-RUN: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=YP_009047204.1&rettype=fasta&retmode=text -> DB-01_20261225/MERS-CoV_EMC-2012_YP_009047204.1.fasta
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=YP_003767.1&rettype=fasta&retmode=text -> DB-01_20261225/HCoV-NL63_YP_003767.1.fasta
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://rest.uniprot.org/uniprotkb/Q9BYF1.fasta -> DB-02_20261225/hACE2_Q9BYF1.fasta
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://rest.uniprot.org/uniprotkb/P27487.fasta -> DB-02_20261225/hDPP4_P27487.fasta
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://github.com/jbloomlab/SARSr-CoV_homolog_survey/archive/refs/heads/master.zip -> SRC-W01_20261225/SARSr-CoV_homolog_survey_master.zip
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1038/s41564-020-0688-y -> SRC-W02_20261225/10.1038_s41564-020-0688-y.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1371/journal.ppat.1010828 -> SRC-W03_20261225/10.1371_journal.ppat.1010828.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1371/journal.ppat.1006698 -> SRC-W04_20261225/10.1371_journal.ppat.1006698.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1038/s41586-022-04532-4 -> SRC-W05_20261225/10.1038_s41586-022-04532-4.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1038/s41586-022-05048-7 -> SRC-W05_20261225/10.1038_s41586-022-05048-7.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1080/22221751.2021.1956373 -> SRC-W06_20261225/10.1080_22221751.2021.1956373.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1038/s41559-021-01407-1 -> SRC-W06_20261225/10.1038_s41559-021-01407-1.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1038/nature02145 -> SRC-W07_20261225/10.1038_nature02145.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1126/science.1116480 -> SRC-W07_20261225/10.1126_science.1116480.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1038/nature12711 -> SRC-W07_20261225/10.1038_nature12711.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1038/s41586-020-2180-5 -> SRC-W07_20261225/10.1038_s41586-020-2180-5.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1016/j.cell.2024.12.031 -> SRC-W08_20261225/10.1016_j.cell.2024.12.031.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1016/j.cell.2024.12.032 -> SRC-W09_20261225/10.1016_j.cell.2024.12.032.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1016/j.cell.2025.01.042 -> SRC-W10_20261225/10.1016_j.cell.2025.01.042.html
+2026-12-25 16:26:34,606 | INFO | DRY-RUN: https://doi.org/10.1038/s41467-025-60286-3 -> SRC-W11_20261225/10.1038_s41467-025-60286-3.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1038/s41564-025-02152-y -> SRC-W12_20261225/10.1038_s41564-025-02152-y.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1038/s41586-022-05513-3 -> SRC-W13_20261225/10.1038_s41586-022-05513-3.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1038/nature12005 -> SRC-W14_20261225/10.1038_nature12005.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1038/nature12328 -> SRC-W14_20261225/10.1038_nature12328.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1073/pnas.1405889111 -> SRC-W14_20261225/10.1073_pnas.1405889111.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1016/j.chom.2014.08.009 -> SRC-W14_20261225/10.1016_j.chom.2014.08.009.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1128/JVI.00116-18 -> SRC-W14_20261225/10.1128_JVI.00116-18.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1073/pnas.0409465102 -> SRC-W15_20261225/10.1073_pnas.0409465102.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1073/pnas.0908837106 -> SRC-W15_20261225/10.1073_pnas.0908837106.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1128/JVI.00906-12 -> SRC-W15_20261225/10.1128_JVI.00906-12.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1128/JVI.01953-16 -> SRC-W15_20261225/10.1128_JVI.01953-16.html
+2026-12-25 16:26:34,607 | INFO | DRY-RUN: https://doi.org/10.1016/j.bsheal.2024.09.002 -> SRC-W16_20261225/10.1016_j.bsheal.2024.09.002.html
+2026-12-25 16:26:34,607 | INFO | Dry run complete; rerun with --execute to download.
+2026-12-25 16:26:40,263 | INFO | Scope: reference; source specs: 6
+2026-12-25 16:26:41,360 | INFO | Downloaded DB-01_20261225/SARS-CoV-2_Wuhan-Hu-1_YP_009724390.1.fasta | bytes=1380 | sha256=967a492e6678fc3da299297ba6af8f2cd4f16e5ebc20f964e80cbb23a3955807
+2026-12-25 16:26:41,976 | INFO | Downloaded DB-01_20261225/SARS-CoV-1_Tor2_NP_828851.1.fasta | bytes=1369 | sha256=ddc6c85f2db8fac540f89a44c801ec1f5d3ff47f5d7f907b0b378653aff64f57
+2026-12-25 16:26:42,537 | INFO | Downloaded DB-01_20261225/MERS-CoV_EMC-2012_YP_009047204.1.fasta | bytes=1459 | sha256=5c4d31314147f2e9b52211e857f13d7215c18a44f679d1324262f97fcfe7a6da
+2026-12-25 16:26:43,025 | INFO | Downloaded DB-01_20261225/HCoV-NL63_YP_003767.1.fasta | bytes=1429 | sha256=8260ea81dd974dbf1c19e6e6f4fbe57e173727fbba06ab0d17c3214331efde91
+2026-12-25 16:26:43,885 | INFO | Downloaded DB-02_20261225/hACE2_Q9BYF1.fasta | bytes=915 | sha256=38942bf4976d224439a21044572f3b1d51fee6571ebd08eb02c7aa26f525b8f3
+2026-12-25 16:26:44,787 | INFO | Downloaded DB-02_20261225/hDPP4_P27487.fasta | bytes=866 | sha256=60149465ca4297f1817ac1a5a8c1c8517fa66360e02f865956c9b601f76c0e6d
+2026-12-25 16:26:44,790 | INFO | Wrote manifest: data\raw\source_manifest.csv (6 rows)
+2026-12-25 16:26:44,791 | INFO | Wrote manual report: logs\checkpoint2_2_manual_sources.csv (0 rows)
+2026-12-25 16:26:50,978 | INFO | Scope: priority; source specs: 28
+2026-12-25 16:26:59,901 | INFO | Downloaded SRC-W01_20261225/SARSr-CoV_homolog_survey_master.zip | bytes=67526055 | sha256=7f84b365610b0146f952e5262d0e542b985332d163c8464fa19ad6b08ec08911
+2026-12-25 16:27:00,928 | ERROR | Manual required for https://doi.org/10.1038/s41564-020-0688-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:03,974 | INFO | Downloaded SRC-W03_20261225/10.1371_journal.ppat.1010828.html | bytes=208153 | sha256=863cebd1c012ecb273a6acb1664cf12a82c3d75cd92547921c5738203f748954
+2026-12-25 16:27:06,947 | INFO | Downloaded SRC-W04_20261225/10.1371_journal.ppat.1006698.html | bytes=274079 | sha256=389b1d0786ece5f02b04c4ee221ff7ec90bda031f76d9f89e9cf623cffe352dd
+2026-12-25 16:27:07,872 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-04532-4: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:08,764 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05048-7: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:09,186 | ERROR | Manual required for https://doi.org/10.1080/22221751.2021.1956373: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:27:10,205 | ERROR | Manual required for https://doi.org/10.1038/s41559-021-01407-1: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:11,150 | ERROR | Manual required for https://doi.org/10.1038/nature02145: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:11,531 | ERROR | Manual required for https://doi.org/10.1126/science.1116480: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:27:12,558 | ERROR | Manual required for https://doi.org/10.1038/nature12711: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:13,663 | ERROR | Manual required for https://doi.org/10.1038/s41586-020-2180-5: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:15,312 | INFO | Downloaded SRC-W08_20261225/10.1016_j.cell.2024.12.031.html | bytes=2964 | sha256=1163b313e95d06fc9fd6d65cce50c3be4ab4fd65f9e621ad2f68feb94d47b90e
+2026-12-25 16:27:16,756 | INFO | Downloaded SRC-W09_20261225/10.1016_j.cell.2024.12.032.html | bytes=2980 | sha256=0672a41a0337f4221a77d1f9b8bd6400fa70c258469d4828a92bb7b4efbaa99c
+2026-12-25 16:27:18,371 | INFO | Downloaded SRC-W10_20261225/10.1016_j.cell.2025.01.042.html | bytes=2976 | sha256=214df3040ce547e3011caa1b3177579f27e60f57a122e6af894171b8d4f6f721
+2026-12-25 16:27:19,354 | ERROR | Manual required for https://doi.org/10.1038/s41467-025-60286-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:20,386 | ERROR | Manual required for https://doi.org/10.1038/s41564-025-02152-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:21,320 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05513-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:22,322 | ERROR | Manual required for https://doi.org/10.1038/nature12005: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:23,345 | ERROR | Manual required for https://doi.org/10.1038/nature12328: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:27:23,623 | ERROR | Manual required for https://doi.org/10.1073/pnas.1405889111: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:27:25,154 | INFO | Downloaded SRC-W14_20261225/10.1016_j.chom.2014.08.009.html | bytes=3017 | sha256=3a8b0c3755c1db13210e8479d89f8b3c8bca76d37fae4c5885f175030aed6bcb
+2026-12-25 16:27:25,607 | ERROR | Manual required for https://doi.org/10.1128/JVI.00116-18: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:27:25,883 | ERROR | Manual required for https://doi.org/10.1073/pnas.0409465102: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:27:26,186 | ERROR | Manual required for https://doi.org/10.1073/pnas.0908837106: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:27:26,592 | ERROR | Manual required for https://doi.org/10.1128/JVI.00906-12: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:27:27,047 | ERROR | Manual required for https://doi.org/10.1128/JVI.01953-16: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:27:28,571 | INFO | Downloaded SRC-W16_20261225/10.1016_j.bsheal.2024.09.002.html | bytes=2727 | sha256=98e8d5e6d1d8a8459d2512515687c491b89aa574e257035fae7c44b311613608
+2026-12-25 16:27:56,313 | INFO | Scope: all; source specs: 34
+2026-12-25 16:27:56,961 | INFO | Downloaded DB-01_20261225/SARS-CoV-2_Wuhan-Hu-1_YP_009724390.1.fasta | bytes=1380 | sha256=967a492e6678fc3da299297ba6af8f2cd4f16e5ebc20f964e80cbb23a3955807
+2026-12-25 16:27:58,016 | INFO | Downloaded DB-01_20261225/SARS-CoV-1_Tor2_NP_828851.1.fasta | bytes=1369 | sha256=ddc6c85f2db8fac540f89a44c801ec1f5d3ff47f5d7f907b0b378653aff64f57
+2026-12-25 16:27:58,541 | INFO | Downloaded DB-01_20261225/MERS-CoV_EMC-2012_YP_009047204.1.fasta | bytes=1459 | sha256=5c4d31314147f2e9b52211e857f13d7215c18a44f679d1324262f97fcfe7a6da
+2026-12-25 16:27:59,071 | INFO | Downloaded DB-01_20261225/HCoV-NL63_YP_003767.1.fasta | bytes=1429 | sha256=8260ea81dd974dbf1c19e6e6f4fbe57e173727fbba06ab0d17c3214331efde91
+2026-12-25 16:27:59,953 | INFO | Downloaded DB-02_20261225/hACE2_Q9BYF1.fasta | bytes=915 | sha256=38942bf4976d224439a21044572f3b1d51fee6571ebd08eb02c7aa26f525b8f3
+2026-12-25 16:28:00,844 | INFO | Downloaded DB-02_20261225/hDPP4_P27487.fasta | bytes=866 | sha256=60149465ca4297f1817ac1a5a8c1c8517fa66360e02f865956c9b601f76c0e6d
+2026-12-25 16:28:09,659 | INFO | Downloaded SRC-W01_20261225/SARSr-CoV_homolog_survey_master.zip | bytes=67526055 | sha256=7f84b365610b0146f952e5262d0e542b985332d163c8464fa19ad6b08ec08911
+2026-12-25 16:28:10,530 | ERROR | Manual required for https://doi.org/10.1038/s41564-020-0688-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:13,002 | INFO | Downloaded SRC-W03_20261225/10.1371_journal.ppat.1010828.html | bytes=208153 | sha256=863cebd1c012ecb273a6acb1664cf12a82c3d75cd92547921c5738203f748954
+2026-12-25 16:28:15,749 | INFO | Downloaded SRC-W04_20261225/10.1371_journal.ppat.1006698.html | bytes=274079 | sha256=389b1d0786ece5f02b04c4ee221ff7ec90bda031f76d9f89e9cf623cffe352dd
+2026-12-25 16:28:16,809 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-04532-4: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:17,847 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05048-7: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:18,214 | ERROR | Manual required for https://doi.org/10.1080/22221751.2021.1956373: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:28:19,321 | ERROR | Manual required for https://doi.org/10.1038/s41559-021-01407-1: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:20,220 | ERROR | Manual required for https://doi.org/10.1038/nature02145: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:20,483 | ERROR | Manual required for https://doi.org/10.1126/science.1116480: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:28:21,322 | ERROR | Manual required for https://doi.org/10.1038/nature12711: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:22,296 | ERROR | Manual required for https://doi.org/10.1038/s41586-020-2180-5: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:23,700 | INFO | Downloaded SRC-W08_20261225/10.1016_j.cell.2024.12.031.html | bytes=2964 | sha256=1163b313e95d06fc9fd6d65cce50c3be4ab4fd65f9e621ad2f68feb94d47b90e
+2026-12-25 16:28:25,321 | INFO | Downloaded SRC-W09_20261225/10.1016_j.cell.2024.12.032.html | bytes=2980 | sha256=0672a41a0337f4221a77d1f9b8bd6400fa70c258469d4828a92bb7b4efbaa99c
+2026-12-25 16:28:26,865 | INFO | Downloaded SRC-W10_20261225/10.1016_j.cell.2025.01.042.html | bytes=2976 | sha256=214df3040ce547e3011caa1b3177579f27e60f57a122e6af894171b8d4f6f721
+2026-12-25 16:28:27,671 | ERROR | Manual required for https://doi.org/10.1038/s41467-025-60286-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:28,577 | ERROR | Manual required for https://doi.org/10.1038/s41564-025-02152-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:29,448 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05513-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:30,355 | ERROR | Manual required for https://doi.org/10.1038/nature12005: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:31,340 | ERROR | Manual required for https://doi.org/10.1038/nature12328: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:28:31,595 | ERROR | Manual required for https://doi.org/10.1073/pnas.1405889111: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:28:33,061 | INFO | Downloaded SRC-W14_20261225/10.1016_j.chom.2014.08.009.html | bytes=3017 | sha256=3a8b0c3755c1db13210e8479d89f8b3c8bca76d37fae4c5885f175030aed6bcb
+2026-12-25 16:28:33,503 | ERROR | Manual required for https://doi.org/10.1128/JVI.00116-18: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:28:33,729 | ERROR | Manual required for https://doi.org/10.1073/pnas.0409465102: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:28:34,046 | ERROR | Manual required for https://doi.org/10.1073/pnas.0908837106: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:28:34,544 | ERROR | Manual required for https://doi.org/10.1128/JVI.00906-12: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:28:35,002 | ERROR | Manual required for https://doi.org/10.1128/JVI.01953-16: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:28:36,351 | INFO | Downloaded SRC-W16_20261225/10.1016_j.bsheal.2024.09.002.html | bytes=2727 | sha256=98e8d5e6d1d8a8459d2512515687c491b89aa574e257035fae7c44b311613608
+2026-12-25 16:28:36,355 | INFO | Wrote manifest: data\raw\source_manifest.csv (14 rows)
+2026-12-25 16:28:36,355 | INFO | Wrote manual report: logs\checkpoint2_2_manual_sources.csv (20 rows)
+2026-12-25 16:29:52,023 | INFO | Scope: all; source specs: 34
+2026-12-25 16:29:52,979 | INFO | Downloaded DB-01_20261225/SARS-CoV-2_Wuhan-Hu-1_YP_009724390.1.fasta | bytes=1380 | sha256=967a492e6678fc3da299297ba6af8f2cd4f16e5ebc20f964e80cbb23a3955807
+2026-12-25 16:29:53,457 | INFO | Downloaded DB-01_20261225/SARS-CoV-1_Tor2_NP_828851.1.fasta | bytes=1369 | sha256=ddc6c85f2db8fac540f89a44c801ec1f5d3ff47f5d7f907b0b378653aff64f57
+2026-12-25 16:29:53,989 | INFO | Downloaded DB-01_20261225/MERS-CoV_EMC-2012_YP_009047204.1.fasta | bytes=1459 | sha256=5c4d31314147f2e9b52211e857f13d7215c18a44f679d1324262f97fcfe7a6da
+2026-12-25 16:29:54,598 | INFO | Downloaded DB-01_20261225/HCoV-NL63_YP_003767.1.fasta | bytes=1429 | sha256=8260ea81dd974dbf1c19e6e6f4fbe57e173727fbba06ab0d17c3214331efde91
+2026-12-25 16:29:55,545 | INFO | Downloaded DB-02_20261225/hACE2_Q9BYF1.fasta | bytes=915 | sha256=38942bf4976d224439a21044572f3b1d51fee6571ebd08eb02c7aa26f525b8f3
+2026-12-25 16:29:56,487 | INFO | Downloaded DB-02_20261225/hDPP4_P27487.fasta | bytes=866 | sha256=60149465ca4297f1817ac1a5a8c1c8517fa66360e02f865956c9b601f76c0e6d
+2026-12-25 16:30:01,793 | INFO | Downloaded SRC-W01_20261225/SARSr-CoV_homolog_survey_master.zip | bytes=67526055 | sha256=7f84b365610b0146f952e5262d0e542b985332d163c8464fa19ad6b08ec08911
+2026-12-25 16:30:02,845 | ERROR | Manual required for https://doi.org/10.1038/s41564-020-0688-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:05,585 | INFO | Downloaded SRC-W03_20261225/10.1371_journal.ppat.1010828.html | bytes=208153 | sha256=863cebd1c012ecb273a6acb1664cf12a82c3d75cd92547921c5738203f748954
+2026-12-25 16:30:08,138 | INFO | Downloaded SRC-W04_20261225/10.1371_journal.ppat.1006698.html | bytes=274079 | sha256=389b1d0786ece5f02b04c4ee221ff7ec90bda031f76d9f89e9cf623cffe352dd
+2026-12-25 16:30:08,963 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-04532-4: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:09,849 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05048-7: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:10,084 | ERROR | Manual required for https://doi.org/10.1080/22221751.2021.1956373: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:30:10,932 | ERROR | Manual required for https://doi.org/10.1038/s41559-021-01407-1: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:11,842 | ERROR | Manual required for https://doi.org/10.1038/nature02145: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:12,346 | ERROR | Manual required for https://doi.org/10.1126/science.1116480: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:30:13,397 | ERROR | Manual required for https://doi.org/10.1038/nature12711: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:14,242 | ERROR | Manual required for https://doi.org/10.1038/s41586-020-2180-5: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:17,125 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2024.12.031: HTTPError: HTTP Error 404: Not Found
+2026-12-25 16:30:19,658 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2024.12.032: HTTPError: HTTP Error 404: Not Found
+2026-12-25 16:30:22,006 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2025.01.042: HTTPError: HTTP Error 404: Not Found
+2026-12-25 16:30:23,097 | ERROR | Manual required for https://doi.org/10.1038/s41467-025-60286-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:23,939 | ERROR | Manual required for https://doi.org/10.1038/s41564-025-02152-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:24,734 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05513-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:25,710 | ERROR | Manual required for https://doi.org/10.1038/nature12005: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:26,566 | ERROR | Manual required for https://doi.org/10.1038/nature12328: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:30:27,011 | ERROR | Manual required for https://doi.org/10.1073/pnas.1405889111: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:30:29,335 | ERROR | Manual required for https://doi.org/10.1016/j.chom.2014.08.009: HTTPError: HTTP Error 404: Not Found
+2026-12-25 16:30:29,825 | ERROR | Manual required for https://doi.org/10.1128/JVI.00116-18: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:30:30,225 | ERROR | Manual required for https://doi.org/10.1073/pnas.0409465102: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:30:30,488 | ERROR | Manual required for https://doi.org/10.1073/pnas.0908837106: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:30:30,731 | ERROR | Manual required for https://doi.org/10.1128/JVI.00906-12: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:30:30,963 | ERROR | Manual required for https://doi.org/10.1128/JVI.01953-16: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:30:33,770 | ERROR | Manual required for https://doi.org/10.1016/j.bsheal.2024.09.002: HTTPError: HTTP Error 404: Not Found
+2026-12-25 16:30:33,773 | INFO | Wrote manifest: data\raw\source_manifest.csv (9 rows)
+2026-12-25 16:30:33,773 | INFO | Wrote manual report: logs\checkpoint2_2_manual_sources.csv (25 rows)
+2026-12-25 16:30:59,851 | INFO | Scope: all; source specs: 34
+2026-12-25 16:31:00,353 | INFO | Downloaded DB-01_20261225/SARS-CoV-2_Wuhan-Hu-1_YP_009724390.1.fasta | bytes=1380 | sha256=967a492e6678fc3da299297ba6af8f2cd4f16e5ebc20f964e80cbb23a3955807
+2026-12-25 16:31:00,937 | INFO | Downloaded DB-01_20261225/SARS-CoV-1_Tor2_NP_828851.1.fasta | bytes=1369 | sha256=ddc6c85f2db8fac540f89a44c801ec1f5d3ff47f5d7f907b0b378653aff64f57
+2026-12-25 16:31:01,445 | INFO | Downloaded DB-01_20261225/MERS-CoV_EMC-2012_YP_009047204.1.fasta | bytes=1459 | sha256=5c4d31314147f2e9b52211e857f13d7215c18a44f679d1324262f97fcfe7a6da
+2026-12-25 16:31:01,982 | INFO | Downloaded DB-01_20261225/HCoV-NL63_YP_003767.1.fasta | bytes=1429 | sha256=8260ea81dd974dbf1c19e6e6f4fbe57e173727fbba06ab0d17c3214331efde91
+2026-12-25 16:31:02,853 | INFO | Downloaded DB-02_20261225/hACE2_Q9BYF1.fasta | bytes=915 | sha256=38942bf4976d224439a21044572f3b1d51fee6571ebd08eb02c7aa26f525b8f3
+2026-12-25 16:31:03,720 | INFO | Downloaded DB-02_20261225/hDPP4_P27487.fasta | bytes=866 | sha256=60149465ca4297f1817ac1a5a8c1c8517fa66360e02f865956c9b601f76c0e6d
+2026-12-25 16:31:12,603 | INFO | Downloaded SRC-W01_20261225/SARSr-CoV_homolog_survey_master.zip | bytes=67526055 | sha256=7f84b365610b0146f952e5262d0e542b985332d163c8464fa19ad6b08ec08911
+2026-12-25 16:31:13,621 | ERROR | Manual required for https://doi.org/10.1038/s41564-020-0688-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:16,096 | INFO | Downloaded SRC-W03_20261225/10.1371_journal.ppat.1010828.html | bytes=208153 | sha256=863cebd1c012ecb273a6acb1664cf12a82c3d75cd92547921c5738203f748954
+2026-12-25 16:31:18,858 | INFO | Downloaded SRC-W04_20261225/10.1371_journal.ppat.1006698.html | bytes=274079 | sha256=389b1d0786ece5f02b04c4ee221ff7ec90bda031f76d9f89e9cf623cffe352dd
+2026-12-25 16:31:19,796 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-04532-4: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:20,623 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05048-7: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:21,082 | ERROR | Manual required for https://doi.org/10.1080/22221751.2021.1956373: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:22,126 | ERROR | Manual required for https://doi.org/10.1038/s41559-021-01407-1: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:23,045 | ERROR | Manual required for https://doi.org/10.1038/nature02145: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:23,616 | ERROR | Manual required for https://doi.org/10.1126/science.1116480: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:24,501 | ERROR | Manual required for https://doi.org/10.1038/nature12711: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:25,395 | ERROR | Manual required for https://doi.org/10.1038/s41586-020-2180-5: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:28,140 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2024.12.031: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:30,659 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2024.12.032: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:33,430 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2025.01.042: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:34,279 | ERROR | Manual required for https://doi.org/10.1038/s41467-025-60286-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:35,351 | ERROR | Manual required for https://doi.org/10.1038/s41564-025-02152-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:36,463 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05513-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:37,296 | ERROR | Manual required for https://doi.org/10.1038/nature12005: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:38,172 | ERROR | Manual required for https://doi.org/10.1038/nature12328: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:31:38,467 | ERROR | Manual required for https://doi.org/10.1073/pnas.1405889111: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:41,263 | ERROR | Manual required for https://doi.org/10.1016/j.chom.2014.08.009: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:41,675 | ERROR | Manual required for https://doi.org/10.1128/JVI.00116-18: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:42,103 | ERROR | Manual required for https://doi.org/10.1073/pnas.0409465102: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:42,479 | ERROR | Manual required for https://doi.org/10.1073/pnas.0908837106: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:42,939 | ERROR | Manual required for https://doi.org/10.1128/JVI.00906-12: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:43,185 | ERROR | Manual required for https://doi.org/10.1128/JVI.01953-16: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:31:50,374 | ERROR | Manual required for https://doi.org/10.1016/j.bsheal.2024.09.002: HTTPError: HTTP Error 400: Bad Request
+2026-12-25 16:31:50,379 | INFO | Wrote manifest: data\raw\source_manifest.csv (9 rows)
+2026-12-25 16:31:50,380 | INFO | Wrote manual report: logs\checkpoint2_2_manual_sources.csv (25 rows)
+2026-12-25 16:33:05,394 | INFO | Scope: all; source specs: 34
+2026-12-25 16:33:06,450 | INFO | Downloaded DB-01_20261225/SARS-CoV-2_Wuhan-Hu-1_YP_009724390.1.fasta | bytes=1380 | sha256=967a492e6678fc3da299297ba6af8f2cd4f16e5ebc20f964e80cbb23a3955807
+2026-12-25 16:33:06,987 | INFO | Downloaded DB-01_20261225/SARS-CoV-1_Tor2_NP_828851.1.fasta | bytes=1369 | sha256=ddc6c85f2db8fac540f89a44c801ec1f5d3ff47f5d7f907b0b378653aff64f57
+2026-12-25 16:33:07,554 | INFO | Downloaded DB-01_20261225/MERS-CoV_EMC-2012_YP_009047204.1.fasta | bytes=1459 | sha256=5c4d31314147f2e9b52211e857f13d7215c18a44f679d1324262f97fcfe7a6da
+2026-12-25 16:33:08,095 | INFO | Downloaded DB-01_20261225/HCoV-NL63_YP_003767.1.fasta | bytes=1429 | sha256=8260ea81dd974dbf1c19e6e6f4fbe57e173727fbba06ab0d17c3214331efde91
+2026-12-25 16:33:08,969 | INFO | Downloaded DB-02_20261225/hACE2_Q9BYF1.fasta | bytes=915 | sha256=38942bf4976d224439a21044572f3b1d51fee6571ebd08eb02c7aa26f525b8f3
+2026-12-25 16:33:09,828 | INFO | Downloaded DB-02_20261225/hDPP4_P27487.fasta | bytes=866 | sha256=60149465ca4297f1817ac1a5a8c1c8517fa66360e02f865956c9b601f76c0e6d
+2026-12-25 16:33:18,411 | INFO | Downloaded SRC-W01_20261225/SARSr-CoV_homolog_survey_master.zip | bytes=67526055 | sha256=7f84b365610b0146f952e5262d0e542b985332d163c8464fa19ad6b08ec08911
+2026-12-25 16:33:19,517 | ERROR | Manual required for https://doi.org/10.1038/s41564-020-0688-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:21,919 | INFO | Downloaded SRC-W03_20261225/10.1371_journal.ppat.1010828.html | bytes=208153 | sha256=863cebd1c012ecb273a6acb1664cf12a82c3d75cd92547921c5738203f748954
+2026-12-25 16:33:24,523 | INFO | Downloaded SRC-W04_20261225/10.1371_journal.ppat.1006698.html | bytes=274079 | sha256=389b1d0786ece5f02b04c4ee221ff7ec90bda031f76d9f89e9cf623cffe352dd
+2026-12-25 16:33:25,635 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-04532-4: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:26,535 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05048-7: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:27,057 | ERROR | Manual required for https://doi.org/10.1080/22221751.2021.1956373: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:28,186 | ERROR | Manual required for https://doi.org/10.1038/s41559-021-01407-1: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:29,076 | ERROR | Manual required for https://doi.org/10.1038/nature02145: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:29,407 | ERROR | Manual required for https://doi.org/10.1126/science.1116480: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:30,346 | ERROR | Manual required for https://doi.org/10.1038/nature12711: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:31,264 | ERROR | Manual required for https://doi.org/10.1038/s41586-020-2180-5: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:33,934 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2024.12.031: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:36,637 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2024.12.032: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:39,269 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2025.01.042: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:40,191 | ERROR | Manual required for https://doi.org/10.1038/s41467-025-60286-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:41,069 | ERROR | Manual required for https://doi.org/10.1038/s41564-025-02152-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:41,942 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05513-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:42,976 | ERROR | Manual required for https://doi.org/10.1038/nature12005: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:43,856 | ERROR | Manual required for https://doi.org/10.1038/nature12328: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:33:44,358 | ERROR | Manual required for https://doi.org/10.1073/pnas.1405889111: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:46,825 | ERROR | Manual required for https://doi.org/10.1016/j.chom.2014.08.009: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:47,272 | ERROR | Manual required for https://doi.org/10.1128/JVI.00116-18: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:47,567 | ERROR | Manual required for https://doi.org/10.1073/pnas.0409465102: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:48,029 | ERROR | Manual required for https://doi.org/10.1073/pnas.0908837106: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:48,446 | ERROR | Manual required for https://doi.org/10.1128/JVI.00906-12: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:48,866 | ERROR | Manual required for https://doi.org/10.1128/JVI.01953-16: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:33:55,342 | ERROR | Manual required for https://doi.org/10.1016/j.bsheal.2024.09.002: HTTPError: HTTP Error 400: Bad Request
+2026-12-25 16:33:55,346 | INFO | Wrote manifest: data\raw\source_manifest.csv (9 rows)
+2026-12-25 16:33:55,346 | INFO | Wrote manual report: logs\checkpoint2_2_manual_sources.csv (25 rows)
+2026-12-25 16:48:28,321 | INFO | Scope: all; source specs: 34
+2026-12-25 16:48:29,120 | INFO | Downloaded DB-01_20261225/SARS-CoV-2_Wuhan-Hu-1_YP_009724390.1.fasta | bytes=1380 | sha256=967a492e6678fc3da299297ba6af8f2cd4f16e5ebc20f964e80cbb23a3955807
+2026-12-25 16:48:29,793 | INFO | Downloaded DB-01_20261225/SARS-CoV-1_Tor2_NP_828851.1.fasta | bytes=1369 | sha256=ddc6c85f2db8fac540f89a44c801ec1f5d3ff47f5d7f907b0b378653aff64f57
+2026-12-25 16:48:30,354 | INFO | Downloaded DB-01_20261225/MERS-CoV_EMC-2012_YP_009047204.1.fasta | bytes=1459 | sha256=5c4d31314147f2e9b52211e857f13d7215c18a44f679d1324262f97fcfe7a6da
+2026-12-25 16:48:31,352 | INFO | Downloaded DB-01_20261225/HCoV-NL63_YP_003767.1.fasta | bytes=1429 | sha256=8260ea81dd974dbf1c19e6e6f4fbe57e173727fbba06ab0d17c3214331efde91
+2026-12-25 16:48:32,568 | INFO | Downloaded DB-02_20261225/hACE2_Q9BYF1.fasta | bytes=915 | sha256=38942bf4976d224439a21044572f3b1d51fee6571ebd08eb02c7aa26f525b8f3
+2026-12-25 16:48:33,450 | INFO | Downloaded DB-02_20261225/hDPP4_P27487.fasta | bytes=866 | sha256=60149465ca4297f1817ac1a5a8c1c8517fa66360e02f865956c9b601f76c0e6d
+2026-12-25 16:48:42,831 | INFO | Downloaded SRC-W01_20261225/SARSr-CoV_homolog_survey_master.zip | bytes=67526055 | sha256=7f84b365610b0146f952e5262d0e542b985332d163c8464fa19ad6b08ec08911
+2026-12-25 16:48:43,547 | ERROR | Manual required for https://doi.org/10.1038/s41564-020-0688-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:48:46,862 | INFO | Downloaded SRC-W03_20261225/10.1371_journal.ppat.1010828.html | bytes=208153 | sha256=863cebd1c012ecb273a6acb1664cf12a82c3d75cd92547921c5738203f748954
+2026-12-25 16:48:49,651 | INFO | Downloaded SRC-W04_20261225/10.1371_journal.ppat.1006698.html | bytes=274079 | sha256=389b1d0786ece5f02b04c4ee221ff7ec90bda031f76d9f89e9cf623cffe352dd
+2026-12-25 16:48:50,029 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-04532-4: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:48:50,443 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05048-7: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:48:51,099 | ERROR | Manual required for https://doi.org/10.1080/22221751.2021.1956373: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:48:51,508 | ERROR | Manual required for https://doi.org/10.1038/s41559-021-01407-1: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:48:51,909 | ERROR | Manual required for https://doi.org/10.1038/nature02145: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:48:52,396 | ERROR | Manual required for https://doi.org/10.1126/science.1116480: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:48:52,775 | ERROR | Manual required for https://doi.org/10.1038/nature12711: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:48:53,164 | ERROR | Manual required for https://doi.org/10.1038/s41586-020-2180-5: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:48:56,420 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2024.12.031: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:48:59,270 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2024.12.032: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:49:02,437 | ERROR | Manual required for https://doi.org/10.1016/j.cell.2025.01.042: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:49:03,028 | ERROR | Manual required for https://doi.org/10.1038/s41467-025-60286-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:49:03,426 | ERROR | Manual required for https://doi.org/10.1038/s41564-025-02152-y: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:49:03,854 | ERROR | Manual required for https://doi.org/10.1038/s41586-022-05513-3: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:49:04,406 | ERROR | Manual required for https://doi.org/10.1038/nature12005: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:49:04,825 | ERROR | Manual required for https://doi.org/10.1038/nature12328: HTTPError: HTTP Error 503: Backend is unhealthy
+2026-12-25 16:49:05,455 | ERROR | Manual required for https://doi.org/10.1073/pnas.1405889111: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:49:08,568 | ERROR | Manual required for https://doi.org/10.1016/j.chom.2014.08.009: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:49:09,063 | ERROR | Manual required for https://doi.org/10.1128/JVI.00116-18: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:49:09,445 | ERROR | Manual required for https://doi.org/10.1073/pnas.0409465102: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:49:10,060 | ERROR | Manual required for https://doi.org/10.1073/pnas.0908837106: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:49:10,687 | ERROR | Manual required for https://doi.org/10.1128/JVI.00906-12: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:49:11,217 | ERROR | Manual required for https://doi.org/10.1128/JVI.01953-16: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:49:14,270 | ERROR | Manual required for https://doi.org/10.1016/j.bsheal.2024.09.002: HTTPError: HTTP Error 403: Forbidden
+2026-12-25 16:49:14,273 | INFO | Wrote manifest: data\raw\source_manifest.csv (9 rows)
+2026-12-25 16:49:14,273 | INFO | Wrote manual report: logs\checkpoint2_2_manual_sources.csv (25 rows)

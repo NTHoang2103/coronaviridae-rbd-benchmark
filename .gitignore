@@ -1,0 +1,26 @@
+# Strict DEC-10 redistribution guard: NEVER commit or publish raw publisher/ND/restricted files
+data/raw/
+data/raw/*
+
+# Python build, cache, and virtual environment artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS, editor, and temporary scratch files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp
+.vscode/
+.idea/
+.licenses/

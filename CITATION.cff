@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, curated benchmark, or evaluation pipeline, please cite it using the metadata below."
+title: "Retrospective Audit of Generalization, Homology Leakage, Probability Calibration, and Selective Abstention in AI Models for Coronaviridae Spike RBD-Human Receptor Benchmarks"
+type: software
+version: "1.1.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/NTHoang2103/coronaviridae-rbd-benchmark"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Thanh Hoang"
+    affiliation: "Thuyloi University, Ho Chi Minh City, Vietnam"
+    email: "2351267263@e.tlu.edu.vn"
+    orcid: "https://orcid.org/0009-0004-2113-9607"
+keywords:
+  - "Coronaviridae"
+  - "receptor-binding domain"
+  - "hACE2"
+  - "hDPP4"
+  - "protein language models"
+  - "data leakage"
+  - "homology partitioning"
+  - "probability calibration"
+  - "selective abstention"
+  - "retrospective benchmark"
+abstract: >-
+  Strictly retrospective, provenance-locked bioinformatics benchmark (v1.1) auditing
+  generalization, homology leakage, reference-database exposure proxies, probability
+  calibration, selective abstention, and design ablations across 87 deduplicated natural
+  Coronaviridae Spike RBDs (449 unmerged human wet-lab assays), 79 locked zero-leakage
+  folds, and 22 models (7 classical/alignment baselines and 15 frozen pLM probes).
+  Zero GISAID sequences and zero restricted publisher raw archives are redistributed.

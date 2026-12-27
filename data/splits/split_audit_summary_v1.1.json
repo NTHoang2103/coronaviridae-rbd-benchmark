@@ -1,0 +1,455 @@
+{
+  "dataset_version": "v1.1",
+  "gate3_ready_for_review": true,
+  "terminology_compliance": {
+    "rule": "DEC-12",
+    "allowed_descriptors": [
+      "reference-database similarity",
+      "potential exposure proxy"
+    ],
+    "confirmed_pretraining_leakage_claimed": false,
+    "note": "Public NCBI/UniProt/UniParc/UniRef dates and sequence similarity provide an indirect potential exposure proxy relative to published pLM cutoffs; they do not constitute proof of exact checkpoint pretraining membership without official snapshot manifests."
+  },
+  "checkpoint3_1_similarity_overview": {
+    "n_unique_rbds": 87,
+    "n_unique_pairs": 3741,
+    "nearest_neighbor_identity_stats": {
+      "min": 0.463768,
+      "median": 0.973094,
+      "max": 0.995833,
+      "count_ge_0.90": 68,
+      "count_ge_0.80": 75,
+      "count_ge_0.70": 83
+    }
+  },
+  "checkpoint3_2_split_leakage_overview": {
+    "total_folds_audited": 79,
+    "folds_by_protocol": {
+      "random_stratified": 50,
+      "sequence_similarity": 18,
+      "temporal": 4,
+      "clade_held_out": 7
+    },
+    "infeasible_protocols": [
+      {
+        "protocol": "sequence_similarity",
+        "variant": "sim_50",
+        "target_receptor": "hDPP4",
+        "reason": "All 9 hDPP4-positive Merbecovirus RBDs collapse into 1 connected component at <=60% global identity."
+      },
+      {
+        "protocol": "clade_held_out",
+        "variant": "clade_anchor_loco",
+        "target_receptor": "hDPP4",
+        "reason": "All 9 published hDPP4-positive RBDs belong exclusively to MERBECO_MERS; holding out MERBECO_MERS leaves 0 positive training samples."
+      }
+    ],
+    "violations_count": 0,
+    "reproducibility_verified": true,
+    "all_leakage_checks_passed": true,
+    "protocol_homology_exposure_summary": {
+      "clade_held_out/clade_anchor_loco/hACE2": {
+        "n_folds": 4,
+        "max_train_test_identity": 0.784753,
+        "mean_of_fold_mean_nn_identity": 0.482332,
+        "mean_frac_test_ge_80pct": 0.0,
+        "mean_frac_test_ge_90pct": 0.0
+      },
+      "clade_held_out/hdpp4_merbeco_subclade/hDPP4": {
+        "n_folds": 2,
+        "max_train_test_identity": 0.633333,
+        "mean_of_fold_mean_nn_identity": 0.549274,
+        "mean_frac_test_ge_80pct": 0.0,
+        "mean_frac_test_ge_90pct": 0.0
+      },
+      "clade_held_out/hdpp4_non_merbeco_specificity/hDPP4": {
+        "n_folds": 1,
+        "max_train_test_identity": 0.308696,
+        "mean_of_fold_mean_nn_identity": 0.270903,
+        "mean_frac_test_ge_80pct": 0.0,
+        "mean_frac_test_ge_90pct": 0.0
+      },
+      "random_stratified/random_5fold/hACE2": {
+        "n_folds": 25,
+        "max_train_test_identity": 0.995516,
+        "mean_of_fold_mean_nn_identity": 0.860687,
+        "mean_frac_test_ge_80pct": 0.6871,
+        "mean_frac_test_ge_90pct": 0.6027
+      },
+      "random_stratified/random_5fold/hDPP4": {
+        "n_folds": 25,
+        "max_train_test_identity": 0.995833,
+        "mean_of_fold_mean_nn_identity": 0.914153,
+        "mean_frac_test_ge_80pct": 0.8573,
+        "mean_frac_test_ge_90pct": 0.768
+      },
+      "sequence_similarity/sim_50/hACE2": {
+        "n_folds": 3,
+        "max_train_test_identity": 0.430962,
+        "mean_of_fold_mean_nn_identity": 0.3414,
+        "mean_frac_test_ge_80pct": 0.0,
+        "mean_frac_test_ge_90pct": 0.0
+      },
+      "sequence_similarity/sim_70/hACE2": {
+        "n_folds": 4,
+        "max_train_test_identity": 0.683258,
+        "mean_of_fold_mean_nn_identity": 0.578746,
+        "mean_frac_test_ge_80pct": 0.0,
+        "mean_frac_test_ge_90pct": 0.0
+      },
+      "sequence_similarity/sim_70/hDPP4": {
+        "n_folds": 2,
+        "max_train_test_identity": 0.633333,
+        "mean_of_fold_mean_nn_identity": 0.405141,
+        "mean_frac_test_ge_80pct": 0.0,
+        "mean_frac_test_ge_90pct": 0.0
+      },
+      "sequence_similarity/sim_80/hACE2": {
+        "n_folds": 5,
+        "max_train_test_identity": 0.784753,
+        "mean_of_fold_mean_nn_identity": 0.689513,
+        "mean_frac_test_ge_80pct": 0.0,
+        "mean_frac_test_ge_90pct": 0.0
+      },
+      "sequence_similarity/sim_80/hDPP4": {
+        "n_folds": 4,
+        "max_train_test_identity": 0.791667,
+        "mean_of_fold_mean_nn_identity": 0.674379,
+        "mean_frac_test_ge_80pct": 0.0,
+        "mean_frac_test_ge_90pct": 0.0
+      },
+      "temporal/temporal_cutoff_2020/hACE2": {
+        "n_folds": 1,
+        "max_train_test_identity": 0.991304,
+        "mean_of_fold_mean_nn_identity": 0.725201,
+        "mean_frac_test_ge_80pct": 0.4167,
+        "mean_frac_test_ge_90pct": 0.25
+      },
+      "temporal/temporal_cutoff_2020/hDPP4": {
+        "n_folds": 1,
+        "max_train_test_identity": 0.991304,
+        "mean_of_fold_mean_nn_identity": 0.709531,
+        "mean_frac_test_ge_80pct": 0.4091,
+        "mean_frac_test_ge_90pct": 0.2273
+      },
+      "temporal/temporal_cutoff_2022/hACE2": {
+        "n_folds": 1,
+        "max_train_test_identity": 0.991304,
+        "mean_of_fold_mean_nn_identity": 0.665004,
+        "mean_frac_test_ge_80pct": 0.1667,
+        "mean_frac_test_ge_90pct": 0.1667
+      },
+      "temporal/temporal_cutoff_2022/hDPP4": {
+        "n_folds": 1,
+        "max_train_test_identity": 0.991304,
+        "mean_of_fold_mean_nn_identity": 0.805704,
+        "mean_frac_test_ge_80pct": 0.5278,
+        "mean_frac_test_ge_90pct": 0.3056
+      }
+    }
+  },
+  "checkpoint3_3_reference_db_exposure_proxy": {
+    "plm_reference_cutoffs": {
+      "esm1b": {
+        "model_label": "ESM-1b",
+        "cutoff_date": "2018-03-31",
+        "published_basis": "UniRef50 UR50/S 2018_03 (Rives et al., PNAS 2021)"
+      },
+      "prott5": {
+        "model_label": "ProtT5-XL-U50",
+        "cutoff_date": "2019-07-31",
+        "published_basis": "BFD + UniRef50 2019 (Elnaggar et al., IEEE TPAMI 2022)"
+      },
+      "esm2": {
+        "model_label": "ESM-2",
+        "cutoff_date": "2021-04-30",
+        "published_basis": "UniRef50/UniRef90 2021_04 (Lin et al., Science 2023)"
+      }
+    },
+    "all_87_rbds": {
+      "n_sequences": 87,
+      "n_resolved_public_date": 87,
+      "n_uniprotkb_matched": 50,
+      "n_uniparc_only_matched": 33,
+      "n_uniref50_matched": 50,
+      "n_wetlab_post_2020_but_seq_pre_esm2": 37,
+      "by_plm_cutoff": {
+        "esm1b": {
+          "model_label": "ESM-1b",
+          "cutoff_date": "2018-03-31",
+          "n_exact_pre_cutoff_public": 55,
+          "frac_exact_pre_cutoff_public": 0.6322,
+          "tier_counts": {
+            "exact_pre_cutoff_public": 55,
+            "post_cutoff_high_ref_similarity_ge80": 6,
+            "post_cutoff_low_ref_similarity_lt50": 10,
+            "post_cutoff_moderate_ref_similarity_50_80": 16
+          }
+        },
+        "prott5": {
+          "model_label": "ProtT5-XL-U50",
+          "cutoff_date": "2019-07-31",
+          "n_exact_pre_cutoff_public": 58,
+          "frac_exact_pre_cutoff_public": 0.6667,
+          "tier_counts": {
+            "exact_pre_cutoff_public": 58,
+            "post_cutoff_high_ref_similarity_ge80": 5,
+            "post_cutoff_low_ref_similarity_lt50": 10,
+            "post_cutoff_moderate_ref_similarity_50_80": 14
+          }
+        },
+        "esm2": {
+          "model_label": "ESM-2",
+          "cutoff_date": "2021-04-30",
+          "n_exact_pre_cutoff_public": 72,
+          "frac_exact_pre_cutoff_public": 0.8276,
+          "tier_counts": {
+            "exact_pre_cutoff_public": 72,
+            "post_cutoff_high_ref_similarity_ge80": 7,
+            "post_cutoff_low_ref_similarity_lt50": 2,
+            "post_cutoff_moderate_ref_similarity_50_80": 6
+          }
+        }
+      }
+    },
+    "hACE2_binary_47": {
+      "n_sequences": 47,
+      "n_resolved_public_date": 47,
+      "n_uniprotkb_matched": 23,
+      "n_uniparc_only_matched": 21,
+      "n_uniref50_matched": 23,
+      "n_wetlab_post_2020_but_seq_pre_esm2": 11,
+      "by_plm_cutoff": {
+        "esm1b": {
+          "model_label": "ESM-1b",
+          "cutoff_date": "2018-03-31",
+          "n_exact_pre_cutoff_public": 27,
+          "frac_exact_pre_cutoff_public": 0.5745,
+          "tier_counts": {
+            "exact_pre_cutoff_public": 27,
+            "post_cutoff_high_ref_similarity_ge80": 4,
+            "post_cutoff_low_ref_similarity_lt50": 3,
+            "post_cutoff_moderate_ref_similarity_50_80": 13
+          }
+        },
+        "prott5": {
+          "model_label": "ProtT5-XL-U50",
+          "cutoff_date": "2019-07-31",
+          "n_exact_pre_cutoff_public": 29,
+          "frac_exact_pre_cutoff_public": 0.617,
+          "tier_counts": {
+            "exact_pre_cutoff_public": 29,
+            "post_cutoff_high_ref_similarity_ge80": 3,
+            "post_cutoff_low_ref_similarity_lt50": 3,
+            "post_cutoff_moderate_ref_similarity_50_80": 12
+          }
+        },
+        "esm2": {
+          "model_label": "ESM-2",
+          "cutoff_date": "2021-04-30",
+          "n_exact_pre_cutoff_public": 34,
+          "frac_exact_pre_cutoff_public": 0.7234,
+          "tier_counts": {
+            "exact_pre_cutoff_public": 34,
+            "post_cutoff_high_ref_similarity_ge80": 5,
+            "post_cutoff_low_ref_similarity_lt50": 2,
+            "post_cutoff_moderate_ref_similarity_50_80": 6
+          }
+        }
+      }
+    },
+    "hDPP4_binary_76": {
+      "n_sequences": 76,
+      "n_resolved_public_date": 76,
+      "n_uniprotkb_matched": 46,
+      "n_uniparc_only_matched": 28,
+      "n_uniref50_matched": 46,
+      "n_wetlab_post_2020_but_seq_pre_esm2": 35,
+      "by_plm_cutoff": {
+        "esm1b": {
+          "model_label": "ESM-1b",
+          "cutoff_date": "2018-03-31",
+          "n_exact_pre_cutoff_public": 53,
+          "frac_exact_pre_cutoff_public": 0.6974,
+          "tier_counts": {
+            "exact_pre_cutoff_public": 53,
+            "post_cutoff_high_ref_similarity_ge80": 5,
+            "post_cutoff_low_ref_similarity_lt50": 10,
+            "post_cutoff_moderate_ref_similarity_50_80": 8
+          }
+        },
+        "prott5": {
+          "model_label": "ProtT5-XL-U50",
+          "cutoff_date": "2019-07-31",
+          "n_exact_pre_cutoff_public": 55,
+          "frac_exact_pre_cutoff_public": 0.7237,
+          "tier_counts": {
+            "exact_pre_cutoff_public": 55,
+            "post_cutoff_high_ref_similarity_ge80": 5,
+            "post_cutoff_low_ref_similarity_lt50": 10,
+            "post_cutoff_moderate_ref_similarity_50_80": 6
+          }
+        },
+        "esm2": {
+          "model_label": "ESM-2",
+          "cutoff_date": "2021-04-30",
+          "n_exact_pre_cutoff_public": 67,
+          "frac_exact_pre_cutoff_public": 0.8816,
+          "tier_counts": {
+            "exact_pre_cutoff_public": 67,
+            "post_cutoff_high_ref_similarity_ge80": 4,
+            "post_cutoff_low_ref_similarity_lt50": 2,
+            "post_cutoff_moderate_ref_similarity_50_80": 3
+          }
+        }
+      }
+    },
+    "test_partition_exposure": {
+      "temporal/temporal_cutoff_2020/hACE2/train_le_2020_test_ge_2021": {
+        "n_test": 24,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 11,
+        "esm1b_exact_pre_cutoff": 5,
+        "prott5_exact_pre_cutoff": 7,
+        "esm2_exact_pre_cutoff": 11,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 11,
+          "post_cutoff_high_ref_similarity_ge80": 5,
+          "post_cutoff_low_ref_similarity_lt50": 2,
+          "post_cutoff_moderate_ref_similarity_50_80": 6
+        }
+      },
+      "temporal/temporal_cutoff_2020/hDPP4/train_le_2020_test_ge_2021": {
+        "n_test": 44,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 35,
+        "esm1b_exact_pre_cutoff": 22,
+        "prott5_exact_pre_cutoff": 23,
+        "esm2_exact_pre_cutoff": 35,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 35,
+          "post_cutoff_high_ref_similarity_ge80": 4,
+          "post_cutoff_low_ref_similarity_lt50": 2,
+          "post_cutoff_moderate_ref_similarity_50_80": 3
+        }
+      },
+      "temporal/temporal_cutoff_2022/hACE2/train_le_2022_test_ge_2025": {
+        "n_test": 12,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 5,
+        "esm1b_exact_pre_cutoff": 4,
+        "prott5_exact_pre_cutoff": 5,
+        "esm2_exact_pre_cutoff": 5,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 5,
+          "post_cutoff_low_ref_similarity_lt50": 2,
+          "post_cutoff_moderate_ref_similarity_50_80": 5
+        }
+      },
+      "temporal/temporal_cutoff_2022/hDPP4/train_le_2022_test_ge_2025": {
+        "n_test": 36,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 29,
+        "esm1b_exact_pre_cutoff": 20,
+        "prott5_exact_pre_cutoff": 21,
+        "esm2_exact_pre_cutoff": 29,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 29,
+          "post_cutoff_high_ref_similarity_ge80": 2,
+          "post_cutoff_low_ref_similarity_lt50": 2,
+          "post_cutoff_moderate_ref_similarity_50_80": 3
+        }
+      },
+      "clade_held_out/clade_anchor_loco/hACE2/clade_ALPHA_NL63": {
+        "n_test": 2,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 0,
+        "esm1b_exact_pre_cutoff": 2,
+        "prott5_exact_pre_cutoff": 2,
+        "esm2_exact_pre_cutoff": 2,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 2
+        }
+      },
+      "clade_held_out/clade_anchor_loco/hACE2/clade_MERBECO_MERS": {
+        "n_test": 16,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 7,
+        "esm1b_exact_pre_cutoff": 7,
+        "prott5_exact_pre_cutoff": 8,
+        "esm2_exact_pre_cutoff": 9,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 9,
+          "post_cutoff_low_ref_similarity_lt50": 2,
+          "post_cutoff_moderate_ref_similarity_50_80": 5
+        }
+      },
+      "clade_held_out/clade_anchor_loco/hACE2/clade_SARBECO_CLADE1A_SARS1": {
+        "n_test": 23,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 3,
+        "esm1b_exact_pre_cutoff": 18,
+        "prott5_exact_pre_cutoff": 19,
+        "esm2_exact_pre_cutoff": 21,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 21,
+          "post_cutoff_high_ref_similarity_ge80": 2
+        }
+      },
+      "clade_held_out/clade_anchor_loco/hACE2/clade_SARBECO_CLADE1B_SARS2": {
+        "n_test": 6,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 1,
+        "esm1b_exact_pre_cutoff": 0,
+        "prott5_exact_pre_cutoff": 0,
+        "esm2_exact_pre_cutoff": 2,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 2,
+          "post_cutoff_high_ref_similarity_ge80": 3,
+          "post_cutoff_moderate_ref_similarity_50_80": 1
+        }
+      },
+      "clade_held_out/hdpp4_merbeco_subclade/hDPP4/hdpp4_merbeco_HKU4_lineage": {
+        "n_test": 19,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 13,
+        "esm1b_exact_pre_cutoff": 4,
+        "prott5_exact_pre_cutoff": 6,
+        "esm2_exact_pre_cutoff": 15,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 15,
+          "post_cutoff_high_ref_similarity_ge80": 1,
+          "post_cutoff_low_ref_similarity_lt50": 2,
+          "post_cutoff_moderate_ref_similarity_50_80": 1
+        }
+      },
+      "clade_held_out/hdpp4_merbeco_subclade/hDPP4/hdpp4_merbeco_MERS_lineage": {
+        "n_test": 24,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 19,
+        "esm1b_exact_pre_cutoff": 21,
+        "prott5_exact_pre_cutoff": 21,
+        "esm2_exact_pre_cutoff": 21,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 21,
+          "post_cutoff_high_ref_similarity_ge80": 1,
+          "post_cutoff_moderate_ref_similarity_50_80": 2
+        }
+      },
+      "clade_held_out/hdpp4_non_merbeco_specificity/hDPP4/hdpp4_non_merbeco_specificity": {
+        "n_test": 33,
+        "n_wetlab_post_2020_but_seq_pre_esm2": 3,
+        "esm1b_exact_pre_cutoff": 28,
+        "prott5_exact_pre_cutoff": 28,
+        "esm2_exact_pre_cutoff": 31,
+        "esm2_tier_counts": {
+          "exact_pre_cutoff_public": 31,
+          "post_cutoff_high_ref_similarity_ge80": 2
+        }
+      }
+    }
+  },
+  "phase3_artifact_sha256": {
+    "data/splits/split_config_v1.1.yaml": "42bcc368cdc4e3e755a8600274d335a5961886b57187c055764e28ae596c54c3",
+    "data/splits/pairwise_identity_v1.1.csv": "edb1be9b01bfe78f4e3f066f4518ed700125da0d1f86ef3fbabfa97af29f88ff",
+    "data/splits/similarity_clusters_v1.1.csv": "06c2ffd012a227d3356f5c5ba2f821e8f19c8c428b5e75e5f6a026d80830a90b",
+    "data/splits/similarity_summary_v1.1.json": "12bb83aeb0ebaa72bb552638ac7ee0e7ed518985911b80751f474bbf5b34110e",
+    "data/splits/splits_random_stratified_v1.1.csv": "245a850f8646c1922093db03a28697fac103f339bb6443f4f2f9c030bccffe31",
+    "data/splits/splits_sequence_similarity_v1.1.csv": "f1dce393e02cacebb801550b955b976fb1bc9048ff1e1d3e53a625151737188d",
+    "data/splits/splits_temporal_v1.1.csv": "4e048cc057c1fcafed239fde23c9f827234d241fc67ee2d8b39287e4cc583327",
+    "data/splits/splits_clade_held_out_v1.1.csv": "1acd84abcfee051fb7f83fb1df894cb2c5099a4848b102f0e8daf8da31e5f124",
+    "data/splits/split_index_manifest_v1.1.json": "ad133b694c6b55eb8293d519d5ba8a4af9f015bca149256dc1d1c677ff074d34",
+    "data/splits/split_leakage_audit_v1.1.json": "79c0279c501fc55d030155202c64220938f6863cf464db032219cfaaf4b23513",
+    "data/splits/exposure_proxy_v1.1.csv": "2bd7a76a5a96ecd0293286332018c41ad189828b7ffb60a23b928b196194e653"
+  }
+}

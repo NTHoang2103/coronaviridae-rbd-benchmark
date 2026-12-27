@@ -1,0 +1,166 @@
+# Locked Phase 6 Evaluation Methodology Improvement & Ablation Configuration (v1.1)
+# Pre-registered at Checkpoint 6.1 BEFORE executing any Phase 6 experiments (Checkpoints 6.2-6.4).
+# Strictly inherits Gate 1 (DEC-01..DEC-12), Gate 2 (dataset v1.1), Gate 3 (splits v1.1),
+# Gate 4/Phase 4 benchmark (v1.1), and Phase 5 Key Findings (v1.1).
+
+config_version: "v1.1"
+created_date: "2026-12-26"
+governing_decisions:
+  - "DEC-02"  # Strictly retrospective evaluation methodology only; NO sequence optimization/screening/design
+  - "DEC-07"  # Preserve strict consensus labels as primary; treat CONFLICT/NA sensitivity strictly as diagnostic ablations
+  - "DEC-09"  # Preserve unique_rbd_sequence_id deduplication; simulate non-deduplicated split solely to quantify leakage
+  - "DEC-11"  # Versioned immutable configs, scripts, CSV outputs, figures, and SHA-256 manifests
+  - "DEC-12"  # Neutral reference-database similarity / potential exposure proxy terminology (non-causal)
+
+inputs:
+  dataset_version: "v1.1"
+  benchmark_config_yaml: "src/benchmark/config_v1.1.yaml"
+  benchmark_config_sha256: "6c056e8182c7dc0eec3f371ef23c3c2032a95ad99b8d85c69cb1954caec385f5"
+  benchmark_csv: "data/processed/coronaviridae_rbd_benchmark_v1.1.csv"
+  benchmark_csv_sha256: "8362a387fff79aba86376351b01ef0fcfd9c6c996da183a671e1987935c51a87"
+  duplicate_mapping_csv: "data/processed/duplicate_mapping.csv"
+  duplicate_mapping_sha256: "0de99e3d5b90a45e77fd44661798c67a4373b79d3906e5a973d670f71e3d4637"
+  reconciled_labels_csv: "data/intermediate/reconciled_labels_v1.1.csv"
+  reconciled_labels_sha256: "91d6486bcfd8a4ad3886e46be574df6673f07fd328a5a449c4958c2509b0d658"
+  pairwise_identity_csv: "data/splits/pairwise_identity_v1.1.csv"
+  pairwise_identity_sha256: "edb1be9b01bfe78f4e3f066f4518ed700125da0d1f86ef3fbabfa97af29f88ff"
+  similarity_clusters_csv: "data/splits/similarity_clusters_v1.1.csv"
+  similarity_clusters_sha256: "06c2ffd012a227d3356f5c5ba2f821e8f19c8c428b5e75e5f6a026d80830a90b"
+  exposure_proxy_csv: "data/splits/exposure_proxy_v1.1.csv"
+  exposure_proxy_sha256: "2bd7a76a5a96ecd0293286332018c41ad189828b7ffb60a23b928b196194e653"
+  embeddings_dir: "data/embeddings"
+  embeddings_manifest_json: "data/embeddings/embeddings_manifest_v1.1.json"
+  embeddings_manifest_sha256: "78fef0670eac327b7d597c6090f269211502d435d3a320f9424ca44272a77929"
+  phase4_predictions_csv: "results/benchmark_predictions_v1.1.csv"
+  phase4_predictions_sha256: "5494dc3f6dfe855e65db20238286a51cfa571c79d90da48bfc7558a0b06f6886"
+  phase4_oof_summary_csv: "results/benchmark_oof_summary_v1.1.csv"
+  phase4_oof_summary_sha256: "27a21007812363ebaa2cde0a80231304e8abe57bb8b872b58aceb11654d1c4c4"
+  split_files:
+    random_stratified:
+      path: "data/splits/splits_random_stratified_v1.1.csv"
+      sha256: "245a850f8646c1922093db03a28697fac103f339bb6443f4f2f9c030bccffe31"
+    sequence_similarity:
+      path: "data/splits/splits_sequence_similarity_v1.1.csv"
+      sha256: "f1dce393e02cacebb801550b955b976fb1bc9048ff1e1d3e53a625151737188d"
+    temporal:
+      path: "data/splits/splits_temporal_v1.1.csv"
+      sha256: "4e048cc057c1fcafed239fde23c9f827234d241fc67ee2d8b39287e4cc583327"
+    clade_held_out:
+      path: "data/splits/splits_clade_held_out_v1.1.csv"
+      sha256: "1acd84abcfee051fb7f83fb1df894cb2c5099a4848b102f0e8daf8da31e5f124"
+
+evaluation:
+  decision_threshold: 0.5
+  ece_n_bins: 5
+  nll_eps: 1.0e-7
+  bootstrap:
+    n_resamples: 2000
+    confidence_level: 0.95
+    seed: 20261226
+    stratified: true
+  statistical_testing:
+    paired_test: "wilcoxon_signed_rank_two_sided"
+    fdr_method: "benjamini_hochberg"
+    alpha: 0.05
+
+leakage_policy:
+  fit_strictly_on_train_fold: true
+  single_minority_class_fallback: "identity_uncalibrated_logged"
+  prohibited:
+    - "Fitting calibration or threshold tuning on test-fold predictions or labels"
+    - "Computing test-set distribution statistics for OOD score normalization"
+    - "Fitting PCA, oversampling, or covariance matrices outside train_fold"
+
+checkpoint6_2_calibration:
+  description: "In-fold post-hoc probability calibration and inner-OOF threshold selection across all 22 models x 79 locked folds."
+  inner_cv_max_splits: 3
+  methods:
+    - "uncalibrated"
+    - "temperature_scaling"
+    - "platt_sigmoid"
+    - "isotonic"
+    - "uncalibrated_tuned_thresh"
+    - "platt_sigmoid_tuned_thresh"
+  temperature_bounds: [0.05, 20.0]
+  platt_slope_bounds: [0.05, 20.0]
+  platt_intercept_bounds: [-10.0, 10.0]
+  platt_l2_reg: 0.01
+  deterministic_model_seeds: [42]
+  stochastic_model_seeds: [42, 43, 44]
+  all_22_models_evaluated: true
+
+checkpoint6_2_abstention:
+  description: "Uncertainty quantification and selective prediction (Risk-Coverage & AURC/E-AURC) fit strictly on train_fold."
+  coverage_grid: [1.0, 0.9, 0.8, 0.7, 0.6, 0.5]
+  mahalanobis_shrinkage: 0.20
+  uncertainty_methods:
+    - "prob_entropy_uncal"
+    - "prob_entropy_platt"
+    - "homology_distance"
+    - "embedding_ood_cosine"
+    - "embedding_ood_mahalanobis"
+    - "combined_platt_homology"
+
+checkpoint6_3_ablations:
+  # Representative cross-family model panel (8 models spanning all 6 families + ESM-2 scaling)
+  # Selected deterministically from Phase 4/5 findings (no cherry-picking; includes best & failure modes):
+  representative_models:
+    - "homology_blosum62_simkernel"
+    - "seq_physchem_logreg"
+    - "seq_physchem_xgb"
+    - "seq_kmer3_tfidf_logreg"
+    - "plm_esm1b_650m_logreg"
+    - "plm_prott5_xl_u50_rbfsvm"
+    - "plm_esm2_150m_logreg"
+    - "plm_esm2_650m_logreg"
+    - "plm_esm2_650m_rbfsvm"
+    - "plm_esm2_650m_mlp"
+  seeds_deterministic: [42]
+  seeds_stochastic: [42, 43, 44]
+
+  ablation_1_identity_and_linkage:
+    description: "Sensitivity to sequence-identity threshold (90/80/70/60/50%) and single-linkage vs complete-linkage clustering."
+    hACE2_single_linkage_thresholds: [0.90, 0.80, 0.70, 0.60, 0.50]
+    hDPP4_single_linkage_thresholds: [0.90, 0.80, 0.70]
+    hDPP4_infeasible_thresholds: [0.60, 0.50]
+    complete_linkage_thresholds: [0.80, 0.70]
+
+  ablation_2_qc_and_label_policy:
+    description: "DEC-07 sensitivity: consensus_strict vs multi_measurement_only (n>=2) vs untreated_diagnostic (trypsin-resolved) vs NA->0 violation audit."
+    regimes:
+      - "consensus_strict_reference"
+      - "multi_measurement_n_ge2"
+      - "untreated_diagnostic_trypsin_resolved"
+      - "hdpp4_na_imputed_zero_violation_audit"
+    protocols_evaluated:
+      - "random_5fold"
+      - "sim_80"
+      - "clade_held_out"
+
+  ablation_3_duplicate_handling:
+    description: "DEC-09 ablation: deduplicated unique_rbd_sequence_id random 5-fold vs naive non-deduplicated raw record random 5-fold (159 raw records -> 87 unique RBDs)."
+    random_seeds: [42, 43, 44, 45, 46]
+    n_splits: 5
+
+  ablation_4_imbalance_and_regularization:
+    description: "Class-imbalance strategy (balanced vs unweighted vs in-fold oversampling) and high-dimensional pLM regularization (in-fold PCA k=16/32/var95 + L2 C sweep)."
+    imbalance_strategies:
+      - "balanced_default"
+      - "unweighted"
+      - "infold_random_oversample"
+    high_dim_models:
+      - "plm_esm2_650m_logreg"
+      - "plm_esm2_650m_mlp"
+      - "plm_esm1b_650m_logreg"
+    pca_variants:
+      - "no_pca_full_1280d"
+      - "pca_16"
+      - "pca_32"
+      - "pca_var95"
+    logreg_c_sweep: [0.01, 0.1, 0.5, 1.0]
+    protocols_evaluated:
+      - "sim_80"
+      - "clade_anchor_loco"
+      - "hdpp4_merbeco_subclade"
+      - "hdpp4_non_merbeco_specificity"
+      - "temporal_cutoff_2020"

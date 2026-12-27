@@ -1,0 +1,198 @@
+# Locked Phase 4 Retrospective Benchmark Configuration (v1.1)
+# Pre-registered at Checkpoint 4.1 before executing any model runs (Checkpoints 4.2-4.4).
+# Strictly inherits Gate 1 (DEC-01..DEC-12), Gate 2 (dataset v1.1), and Gate 3 (splits v1.1).
+
+config_version: "v1.1"
+created_date: "2026-12-26"
+governing_decisions:
+  - "DEC-02"  # Strictly retrospective evaluation on published wet-lab labels; no screening/design
+  - "DEC-07"  # Strict consensus binary labels per target + secondary assay-category stratification
+  - "DEC-09"  # Deduplicated unique_rbd_sequence_id unit; no duplicate leakage
+  - "DEC-11"  # Versioned immutable configs, predictions, metrics, and logs
+  - "DEC-12"  # Neutral reference-database similarity / potential exposure proxy terminology
+
+inputs:
+  dataset_version: "v1.1"
+  benchmark_csv: "data/processed/coronaviridae_rbd_benchmark_v1.1.csv"
+  benchmark_csv_sha256: "8362a387fff79aba86376351b01ef0fcfd9c6c996da183a671e1987935c51a87"
+  pairwise_identity_csv: "data/splits/pairwise_identity_v1.1.csv"
+  pairwise_identity_sha256: "edb1be9b01bfe78f4e3f066f4518ed700125da0d1f86ef3fbabfa97af29f88ff"
+  exposure_proxy_csv: "data/splits/exposure_proxy_v1.1.csv"
+  exposure_proxy_sha256: "2bd7a76a5a96ecd0293286332018c41ad189828b7ffb60a23b928b196194e653"
+  split_manifest_json: "data/splits/split_index_manifest_v1.1.json"
+  split_manifest_sha256: "ad133b694c6b55eb8293d519d5ba8a4af9f015bca149256dc1d1c677ff074d34"
+  split_files:
+    random_stratified:
+      path: "data/splits/splits_random_stratified_v1.1.csv"
+      sha256: "245a850f8646c1922093db03a28697fac103f339bb6443f4f2f9c030bccffe31"
+    sequence_similarity:
+      path: "data/splits/splits_sequence_similarity_v1.1.csv"
+      sha256: "f1dce393e02cacebb801550b955b976fb1bc9048ff1e1d3e53a625151737188d"
+    temporal:
+      path: "data/splits/splits_temporal_v1.1.csv"
+      sha256: "4e048cc057c1fcafed239fde23c9f827234d241fc67ee2d8b39287e4cc583327"
+    clade_held_out:
+      path: "data/splits/splits_clade_held_out_v1.1.csv"
+      sha256: "1acd84abcfee051fb7f83fb1df894cb2c5099a4848b102f0e8daf8da31e5f124"
+
+evaluation:
+  decision_threshold: 0.5
+  primary_metrics:
+    - "pr_auc"
+    - "roc_auc"
+    - "mcc"
+    - "macro_f1"
+  secondary_metrics:
+    - "balanced_accuracy"
+    - "brier_score"
+    - "specificity"
+    - "fpr"
+    - "sensitivity"
+    - "precision"
+  bootstrap:
+    n_resamples: 2000
+    confidence_level: 0.95
+    seed: 20261226
+    stratified: true
+  stochastic_model_seeds: [42, 43, 44]
+  deterministic_model_seeds: [42]
+  assay_strata_dec07:
+    # Secondary retrospective stratification on out-of-fold predictions (DEC-07)
+    biochemical_supported:
+      hACE2_expected_n: 33
+      hDPP4_expected_n: 12
+    functional_entry_supported:
+      hACE2_expected_n: 43
+      hDPP4_expected_n: 72
+
+preprocessing_policy:
+  fit_strictly_on_train_fold: true
+  allowed_transforms:
+    - "StandardScaler (fit on train_fold only)"
+    - "TfidfVectorizer character 3-mer (fit vocabulary & IDF on train_fold only)"
+    - "train-fold class_weight / scale_pos_weight computed strictly from y_train"
+  prohibited:
+    - "Full-dataset scaling or PCA before splitting"
+    - "Using test-fold labels or features for threshold tuning or feature selection"
+
+models:
+  checkpoint4_2_baselines:
+    - model_id: "homology_blosum62_knn3"
+      family: "alignment_homology"
+      feature_set: "blosum62_pairwise_identity"
+      stochastic: false
+      params:
+        n_neighbors: 3
+    - model_id: "homology_blosum62_simkernel"
+      family: "alignment_homology"
+      feature_set: "blosum62_pairwise_identity"
+      stochastic: false
+      params:
+        temperature: 0.05
+    - model_id: "seq_physchem_logreg"
+      family: "classical_tabular"
+      feature_set: "aac_dpc_physchem_430"
+      stochastic: false
+      params:
+        C: 0.5
+        max_iter: 2000
+        class_weight: "balanced"
+    - model_id: "seq_physchem_rf"
+      family: "classical_tabular"
+      feature_set: "aac_dpc_physchem_430"
+      stochastic: true
+      params:
+        n_estimators: 300
+        max_depth: 8
+        min_samples_leaf: 2
+        class_weight: "balanced"
+    - model_id: "seq_physchem_xgb"
+      family: "classical_tabular"
+      feature_set: "aac_dpc_physchem_430"
+      stochastic: true
+      params:
+        n_estimators: 200
+        max_depth: 3
+        learning_rate: 0.05
+        subsample: 0.8
+        colsample_bytree: 0.5
+        reg_lambda: 2.0
+    - model_id: "seq_physchem_rbfsvm"
+      family: "classical_tabular"
+      feature_set: "aac_dpc_physchem_430"
+      stochastic: false
+      params:
+        C: 1.0
+        kernel: "rbf"
+        class_weight: "balanced"
+    - model_id: "seq_kmer3_tfidf_logreg"
+      family: "sequence_ngram"
+      feature_set: "char_3mer_tfidf_train_fit"
+      stochastic: false
+      params:
+        ngram_range: [3, 3]
+        min_df: 2
+        C: 1.0
+        class_weight: "balanced"
+
+  checkpoint4_3_plms:
+    # Approved by researcher (Full 5-pLM suite matching DEC-12 3-cutoff audit + ESM-2 scaling)
+    cache_policy: "default_hf_cache_C_embeddings_in_data_embeddings_D"
+    pooling: "mean_non_special_tokens"
+    embeddings_dir: "data/embeddings"
+    backbones:
+      - backbone_id: "esm1b_650m"
+        hf_model_id: "facebook/esm1b_t33_650M_UR50S"
+        hf_revision: "refs/pr/2"  # Official HuggingFace SFconvertbot safetensors conversion
+        cutoff_group: "esm1b"
+        published_cutoff: "2018-03-31"
+        embedding_dim: 1280
+        dtype: "float16_cuda_or_float32_cpu"
+      - backbone_id: "prott5_xl_u50"
+        hf_model_id: "Rostlab/prot_t5_xl_half_uniref50-enc"
+        hf_revision: "refs/pr/1"  # Official HuggingFace SFconvertbot safetensors conversion
+        cutoff_group: "prott5"
+        published_cutoff: "2019-07-31"
+        embedding_dim: 1024
+        dtype: "float16_cuda_or_float32_cpu"
+      - backbone_id: "esm2_8m"
+        hf_model_id: "facebook/esm2_t6_8M_UR50D"
+        hf_revision: "main"
+        cutoff_group: "esm2"
+        published_cutoff: "2021-04-30"
+        embedding_dim: 320
+        dtype: "float32"
+      - backbone_id: "esm2_150m"
+        hf_model_id: "facebook/esm2_t30_150M_UR50D"
+        hf_revision: "main"
+        cutoff_group: "esm2"
+        published_cutoff: "2021-04-30"
+        embedding_dim: 640
+        dtype: "float16_cuda_or_float32_cpu"
+      - backbone_id: "esm2_650m"
+        hf_model_id: "facebook/esm2_t33_650M_UR50D"
+        hf_revision: "main"
+        cutoff_group: "esm2"
+        published_cutoff: "2021-04-30"
+        embedding_dim: 1280
+        dtype: "float16_cuda_or_float32_cpu"
+    probes:
+      - probe_id: "logreg"
+        stochastic: false
+        params:
+          C: 0.5
+          max_iter: 2000
+          class_weight: "balanced"
+      - probe_id: "rbfsvm"
+        stochastic: false
+        params:
+          C: 1.0
+          kernel: "rbf"
+          class_weight: "balanced"
+      - probe_id: "mlp"
+        stochastic: true
+        params:
+          hidden_layer_sizes: [64]
+          alpha: 0.1
+          max_iter: 1500
+          early_stopping: false

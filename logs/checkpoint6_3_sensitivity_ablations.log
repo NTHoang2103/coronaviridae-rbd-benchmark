@@ -1,0 +1,30 @@
+2026-12-26 23:43:57,142 | INFO | A1 hACE2_single_linkage_90        | k=5 | max_id=0.8918 | viol>=T=0.000 | reversal=False
+2026-12-26 23:44:45,695 | INFO | A1 hACE2_single_linkage_80        | k=5 | max_id=0.7848 | viol>=T=0.000 | reversal=True
+2026-12-26 23:45:20,895 | INFO | A1 hACE2_single_linkage_70        | k=4 | max_id=0.6833 | viol>=T=0.000 | reversal=True
+2026-12-26 23:45:45,221 | INFO | A1 hACE2_single_linkage_60        | k=3 | max_id=0.5958 | viol>=T=0.000 | reversal=False
+2026-12-26 23:46:14,560 | INFO | A1 hACE2_single_linkage_50        | k=3 | max_id=0.4310 | viol>=T=0.000 | reversal=False
+2026-12-26 23:46:58,529 | INFO | A1 hACE2_complete_linkage_80      | k=5 | max_id=0.7848 | viol>=T=0.000 | reversal=True
+2026-12-26 23:47:36,111 | INFO | A1 hACE2_complete_linkage_70      | k=4 | max_id=0.7793 | viol>=T=0.553 | reversal=True
+2026-12-26 23:48:18,129 | INFO | A1 hDPP4_single_linkage_90        | k=4 | max_id=0.8979 | viol>=T=0.000 | reversal=False
+2026-12-26 23:48:56,419 | INFO | A1 hDPP4_single_linkage_80        | k=4 | max_id=0.7917 | viol>=T=0.000 | reversal=False
+2026-12-26 23:49:16,383 | INFO | A1 hDPP4_single_linkage_70        | k=2 | max_id=0.6333 | viol>=T=0.000 | reversal=False
+2026-12-26 23:49:16,391 | INFO | A1 hDPP4_single_linkage_60        | INFEASIBLE (Infeasible: only 1 positive-bearing cluster(s) across 7 total clusters (largest=32) at 60% single_linkage.)
+2026-12-26 23:49:16,393 | INFO | A1 hDPP4_single_linkage_50        | INFEASIBLE (Infeasible: only 1 positive-bearing cluster(s) across 5 total clusters (largest=32) at 50% single_linkage.)
+2026-12-26 23:49:53,793 | INFO | A1 hDPP4_complete_linkage_80      | k=4 | max_id=0.8201 | viol>=T=0.105 | reversal=False
+2026-12-26 23:50:13,220 | INFO | A1 hDPP4_complete_linkage_70      | k=2 | max_id=0.6333 | viol>=T=0.000 | reversal=False
+2026-12-26 23:54:19,729 | INFO | A2 hACE2_consensus_strict_reference              | n=47 (15 pos / 32 neg)
+2026-12-27 00:01:27,835 | INFO | A2 hACE2_multi_measurement_n_ge2                 | n=38 (12 pos / 26 neg); excludes single-measurement records
+2026-12-27 00:05:55,951 | INFO | A2 hACE2_untreated_diagnostic_trypsin_resolved   | n=83 (15 pos / 68 neg); diagnostic trypsin resolution
+2026-12-27 00:07:28,718 | INFO | A2 hDPP4_consensus_strict_reference              | n=76 (9 pos / 67 neg)
+2026-12-27 00:10:20,073 | INFO | A2 hDPP4_multi_measurement_n_ge2                 | n=66 (9 pos / 57 neg); excludes single-measurement records
+2026-12-27 00:13:17,005 | INFO | A2 hDPP4_untreated_diagnostic_trypsin_resolved   | n=76 (9 pos / 67 neg); diagnostic trypsin resolution
+2026-12-27 00:15:09,921 | INFO | A2 hDPP4_hdpp4_na_imputed_zero_violation_audit   | Injects 0 unmeasured NA records as y=0 into train folds ONLY; evaluated strictly on verified 76 wet-lab test records (DEC-02).
+2026-12-27 00:19:23,371 | INFO | A3 hACE2    | unique=47 -> raw=100 | naive exact-dup leak=72.2%
+2026-12-27 00:22:44,054 | INFO | A3 hDPP4    | unique=76 -> raw=140 | naive exact-dup leak=63.6%
+2026-12-27 00:22:49,157 | INFO | A4a imbalance strategy balanced_default          complete (7 models).
+2026-12-27 00:22:54,198 | INFO | A4a imbalance strategy unweighted                complete (7 models).
+2026-12-27 00:23:00,250 | INFO | A4a imbalance strategy infold_random_oversample  complete (7 models).
+2026-12-27 00:23:03,463 | INFO | A4b/c regularization sweep complete for plm_esm2_650m_logreg.
+2026-12-27 00:24:31,433 | INFO | A4b/c regularization sweep complete for plm_esm2_650m_mlp.
+2026-12-27 00:24:34,671 | INFO | A4b/c regularization sweep complete for plm_esm1b_650m_logreg.
+2026-12-27 00:24:34,731 | INFO | Checkpoint 6.3 complete: wrote 677 ablation rows to results\ablation\sensitivity_ablations_v1.1.csv in 2484.27s.

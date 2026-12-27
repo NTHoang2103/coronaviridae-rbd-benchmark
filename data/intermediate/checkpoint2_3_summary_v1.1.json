@@ -1,0 +1,76 @@
+{
+  "dataset_version": "v1.1",
+  "total_sequence_records": 177,
+  "unique_verified_canonical_rbd_sequences": 89,
+  "total_wetlab_measurements": 449,
+  "total_excluded_stage1_records": 100,
+  "sequences_by_source": {
+    "SRC-W01": 46,
+    "SRC-W02": 31,
+    "SRC-W03": 10,
+    "SRC-W04": 4,
+    "SRC-W05": 3,
+    "SRC-W06": 8,
+    "SRC-W07": 4,
+    "SRC-W08": 2,
+    "SRC-W09": 2,
+    "SRC-W10": 4,
+    "SRC-W11": 37,
+    "SRC-W12": 9,
+    "SRC-W13": 6,
+    "SRC-W14": 7,
+    "SRC-W15": 4
+  },
+  "sequences_by_mapping_status": {
+    "ALIGNED_VERIFIED": 138,
+    "EXACT": 24,
+    "REVIEW": 15
+  },
+  "sequences_by_record_status": {
+    "ACCEPTED": 161,
+    "QUARANTINED": 2,
+    "REVIEW": 14
+  },
+  "sequences_by_anchor": {
+    "ALPHA_NL63": 6,
+    "MERBECO_MERS": 65,
+    "SARBECO_CLADE1A_SARS1": 87,
+    "SARBECO_CLADE1B_SARS2": 19
+  },
+  "measurements_by_source": {
+    "SRC-W01": 46,
+    "SRC-W02": 126,
+    "SRC-W03": 22,
+    "SRC-W04": 4,
+    "SRC-W05": 4,
+    "SRC-W06": 14,
+    "SRC-W07": 4,
+    "SRC-W08": 8,
+    "SRC-W09": 2,
+    "SRC-W10": 9,
+    "SRC-W11": 148,
+    "SRC-W12": 26,
+    "SRC-W13": 24,
+    "SRC-W14": 8,
+    "SRC-W15": 4
+  },
+  "measurements_by_receptor": {
+    "hACE2": 268,
+    "hDPP4": 181
+  },
+  "measurements_by_assay_category": {
+    "biochemical_binding": 86,
+    "functional_entry": 363
+  },
+  "measurements_by_reported_call": {
+    "0": 291,
+    "1": 132,
+    "NA": 4,
+    "WEAK": 22
+  },
+  "excluded_by_rule": {
+    "DEC-04": 81,
+    "DEC-05": 1,
+    "DEC-07": 18
+  }
+}

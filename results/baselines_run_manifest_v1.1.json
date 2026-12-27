@@ -1,0 +1,103 @@
+{
+  "dataset_version": "v1.1",
+  "checkpoint": "4.2_classical_and_homology_baselines",
+  "executed_utc": "2026-12-26T11:24:23.305974+00:00",
+  "environment": {
+    "python": "3.11.4",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.1.2",
+    "biopython": "1.88"
+  },
+  "total_models": 7,
+  "total_folds_per_seed": 79,
+  "total_fold_runs": 869,
+  "total_prediction_rows": 12617,
+  "total_oof_summary_rows": 98,
+  "bootstrap_elapsed_sec": 24.63,
+  "models": {
+    "homology_blosum62_knn3": {
+      "model_family": "alignment_homology",
+      "feature_set": "blosum62_pairwise_identity",
+      "seeds": [
+        42
+      ],
+      "n_fold_runs": 79,
+      "n_prediction_rows": 1147,
+      "elapsed_sec": 0.056
+    },
+    "homology_blosum62_simkernel": {
+      "model_family": "alignment_homology",
+      "feature_set": "blosum62_pairwise_identity",
+      "seeds": [
+        42
+      ],
+      "n_fold_runs": 79,
+      "n_prediction_rows": 1147,
+      "elapsed_sec": 0.047
+    },
+    "seq_physchem_logreg": {
+      "model_family": "classical_tabular",
+      "feature_set": "aac_dpc_physchem_430",
+      "seeds": [
+        42
+      ],
+      "n_fold_runs": 79,
+      "n_prediction_rows": 1147,
+      "elapsed_sec": 0.494
+    },
+    "seq_physchem_rf": {
+      "model_family": "classical_tabular",
+      "feature_set": "aac_dpc_physchem_430",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_fold_runs": 237,
+      "n_prediction_rows": 3441,
+      "elapsed_sec": 49.664
+    },
+    "seq_physchem_xgb": {
+      "model_family": "classical_tabular",
+      "feature_set": "aac_dpc_physchem_430",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_fold_runs": 237,
+      "n_prediction_rows": 3441,
+      "elapsed_sec": 10.663
+    },
+    "seq_physchem_rbfsvm": {
+      "model_family": "classical_tabular",
+      "feature_set": "aac_dpc_physchem_430",
+      "seeds": [
+        42
+      ],
+      "n_fold_runs": 79,
+      "n_prediction_rows": 1147,
+      "elapsed_sec": 0.895
+    },
+    "seq_kmer3_tfidf_logreg": {
+      "model_family": "sequence_ngram",
+      "feature_set": "char_3mer_tfidf_train_fit",
+      "seeds": [
+        42
+      ],
+      "n_fold_runs": 79,
+      "n_prediction_rows": 1147,
+      "elapsed_sec": 0.745
+    }
+  },
+  "config_path": "src/benchmark/config_v1.1.yaml",
+  "config_sha256": "6c056e8182c7dc0eec3f371ef23c3c2032a95ad99b8d85c69cb1954caec385f5",
+  "output_artifact_sha256": {
+    "results/benchmark_predictions_baselines_v1.1.csv": "99b098b86ed480f7f6ee0947a43d02cae86838104ca6d41f8faf47cf77b54654",
+    "results/benchmark_raw_metrics_baselines_v1.1.csv": "e30121f81b99479b45440a5e02506bac49c65b4ec6ead7120d371238f03b044c",
+    "results/benchmark_oof_summary_baselines_v1.1.csv": "c03f88f110e2e8c0846c453bca991e551547726e717e966df259edcfa593cc4f"
+  },
+  "config_sha256_note": "Synced after pinning Checkpoint 4.3 safetensors hf_revision (esm1b refs/pr/2, prott5 refs/pr/1); Checkpoint 4.2 baseline specs unchanged."
+}

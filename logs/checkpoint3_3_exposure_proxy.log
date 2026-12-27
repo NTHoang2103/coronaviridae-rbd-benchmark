@@ -1,0 +1,19 @@
+2026-12-26 17:51:57,552 | INFO | Starting Checkpoint 3.3 lightweight REST audit across 87 unique RBDs (65 nuccore, 34 protein, 1 NGDC GWH accessions).
+2026-12-26 17:52:00,115 | INFO | NCBI esummary (nuccore): fetched metadata for 65 query accessions.
+2026-12-26 17:52:04,018 | INFO | NCBI feature table (nuccore->Spike protein_id): resolved 62/65 nucleotide accessions.
+2026-12-26 17:52:08,057 | INFO | NCBI esummary (protein): fetched metadata for 93 query accessions.
+2026-12-26 17:52:10,369 | INFO | NGDC GWH API GWHBAUP01000000 -> releaseTime=2021-05-21
+2026-12-26 17:55:56,479 | INFO | Starting Checkpoint 3.3 lightweight REST audit across 87 unique RBDs (65 nuccore, 34 protein, 1 NGDC GWH accessions).
+2026-12-26 17:55:59,000 | INFO | NCBI esummary (nuccore): fetched metadata for 65 query accessions.
+2026-12-26 17:56:02,642 | INFO | NCBI feature table (nuccore->Spike protein_id): resolved 62/65 nucleotide accessions.
+2026-12-26 17:56:06,768 | INFO | NCBI esummary (protein): fetched metadata for 93 query accessions.
+2026-12-26 17:56:07,479 | INFO | NGDC GWH API GWHBAUP01000000 -> releaseTime=2021-05-21
+2026-12-26 17:56:14,024 | INFO | UniProtKB batch lookup matched 53/93 Spike proteins (51 UniProt entries); querying UniRef...
+2026-12-26 17:56:24,758 | INFO | Querying exact UniRef cluster IDs for 41 remaining UniProt entries...
+2026-12-26 17:57:07,029 | INFO | Querying UniParc archive dates for 40 Spike proteins absent from UniProtKB...
+2026-12-26 17:58:06,706 | INFO | UniProt/UniParc/UniRef lookup complete for 93 Spike proteins: UniProtKB=53, UniParc-only=38, UniRef50=53.
+2026-12-26 17:58:49,705 | INFO | Reusing 87 verified rows from existing data\splits\exposure_proxy_v1.1.csv.
+2026-12-26 17:58:49,739 | INFO | Checkpoint 3.3 exposure proxy audit complete (v1.1): 87/87 resolved public dates | UniProtKB=50 | UniParc-only=33 | UniRef50=50 | wetlab>=2021 & seq<=ESM2=37
+2026-12-26 17:58:49,740 | INFO |   ESM-1b   (<=2018-03-31): exact_pre=55/87 (63.2%) | tiers={'exact_pre_cutoff_public': 55, 'post_cutoff_high_ref_similarity_ge80': 6, 'post_cutoff_low_ref_similarity_lt50': 10, 'post_cutoff_moderate_ref_similarity_50_80': 16}
+2026-12-26 17:58:49,740 | INFO |   ProtT5-XL-U50 (<=2019-07-31): exact_pre=58/87 (66.7%) | tiers={'exact_pre_cutoff_public': 58, 'post_cutoff_high_ref_similarity_ge80': 5, 'post_cutoff_low_ref_similarity_lt50': 10, 'post_cutoff_moderate_ref_similarity_50_80': 14}
+2026-12-26 17:58:49,740 | INFO |   ESM-2    (<=2021-04-30): exact_pre=72/87 (82.8%) | tiers={'exact_pre_cutoff_public': 72, 'post_cutoff_high_ref_similarity_ge80': 7, 'post_cutoff_low_ref_similarity_lt50': 2, 'post_cutoff_moderate_ref_similarity_50_80': 6}

@@ -1,0 +1,12 @@
+2026-12-26 15:58:57,111 | INFO | Checkpoint 2.3 extraction & coordinate mapping complete (v1.0).
+2026-12-26 15:58:57,111 | INFO | Sequences: 176 (unique verified RBDs: 84) | Measurements: 459 | Excluded(stage1): 100
+2026-12-26 15:58:57,111 | INFO | mapping_status: {'ALIGNED_VERIFIED': 133, 'EXACT': 24, 'REVIEW': 19}
+2026-12-26 15:58:57,111 | INFO | record_status: {'ACCEPTED': 156, 'QUARANTINED': 2, 'REVIEW': 18}
+2026-12-26 15:58:57,111 | INFO | measurements_by_receptor: {'hACE2': 272, 'hDPP4': 187}
+2026-12-26 15:58:57,111 | INFO | measurements_by_call: {'0': 297, '1': 135, 'NA': 5, 'WEAK': 22}
+2026-12-26 16:00:20,806 | INFO | Checkpoint 2.3 extraction & coordinate mapping complete (v1.0).
+2026-12-26 16:00:20,807 | INFO | Sequences: 177 (unique verified RBDs: 84) | Measurements: 461 | Excluded(stage1): 100
+2026-12-26 16:00:20,807 | INFO | mapping_status: {'ALIGNED_VERIFIED': 133, 'EXACT': 24, 'REVIEW': 20}
+2026-12-26 16:00:20,807 | INFO | record_status: {'ACCEPTED': 156, 'QUARANTINED': 2, 'REVIEW': 19}
+2026-12-26 16:00:20,807 | INFO | measurements_by_receptor: {'hACE2': 274, 'hDPP4': 187}
+2026-12-26 16:00:20,807 | INFO | measurements_by_call: {'0': 298, '1': 137, 'NA': 4, 'WEAK': 22}

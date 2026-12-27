@@ -1,0 +1,281 @@
+{
+  "dataset_version": "v1.1",
+  "checkpoint": "4.4_phase4_consolidation_and_gate_package",
+  "phase4_gate_ready_for_review": true,
+  "executed_utc": "2026-12-26T13:41:49.655433+00:00",
+  "all_pre_registered_models_accounted_for": true,
+  "failed_or_omitted_runs_count": 0,
+  "total_models": 22,
+  "n_baseline_models": 7,
+  "n_plm_models": 15,
+  "total_locked_folds": 79,
+  "total_fold_runs": 2844,
+  "total_prediction_rows": 41292,
+  "total_oof_summary_rows": 308,
+  "total_assay_stratified_rows": 682,
+  "config_path": "src/benchmark/config_v1.1.yaml",
+  "config_sha256": "6c056e8182c7dc0eec3f371ef23c3c2032a95ad99b8d85c69cb1954caec385f5",
+  "component_manifests": {
+    "embeddings_manifest": {
+      "path": "data/embeddings/embeddings_manifest_v1.1.json",
+      "sha256": "78fef0670eac327b7d597c6090f269211502d435d3a320f9424ca44272a77929"
+    },
+    "baselines_manifest": {
+      "path": "results/baselines_run_manifest_v1.1.json",
+      "sha256": "4076f4aecba018f34cc3953b14c2b0c893cad3e502a5102ff64722c386bf5bab"
+    },
+    "plms_manifest": {
+      "path": "results/plms_run_manifest_v1.1.json",
+      "sha256": "04abcb4e8dd067be3d4d3fe91dd3c0f190a19499954c3f8ac1cef5def8c512e4"
+    }
+  },
+  "environment": {
+    "python": "3.11.4",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "baselines_env": {
+      "python": "3.11.4",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "numpy": "2.2.6",
+      "scikit_learn": "1.7.2",
+      "xgboost": "3.1.2",
+      "biopython": "1.88"
+    },
+    "embeddings_env": {
+      "python": "3.11.4",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "torch": "2.5.1+cu121",
+      "transformers": "5.3.0",
+      "cuda_available": true,
+      "gpu_name": "NVIDIA GeForce GTX 1650 with Max-Q Design"
+    }
+  },
+  "canonical_output_sha256": {
+    "results/benchmark_raw_metrics.csv": "ba6de755d80c5ebff6886f63bec231f278f87d98d64ce919cc0ab671a81e2f2b",
+    "results/benchmark_predictions_v1.1.csv": "5494dc3f6dfe855e65db20238286a51cfa571c79d90da48bfc7558a0b06f6886",
+    "results/benchmark_oof_summary_v1.1.csv": "27a21007812363ebaa2cde0a80231304e8abe57bb8b872b58aceb11654d1c4c4",
+    "results/benchmark_assay_stratified_v1.1.csv": "85ef796d0962261351ffb011256b17ffb89bfaccae8362cb78b79028e4f35d9d"
+  },
+  "highlights": {
+    "best_by_protocol": {
+      "random_5fold/hACE2": {
+        "metric": "pr_auc",
+        "best_model_id": "plm_esm2_650m_mlp",
+        "best_pr_auc": 0.9692,
+        "best_roc_auc": 0.9812,
+        "best_mcc": 0.8042,
+        "worst_model_id": "plm_prott5_xl_u50_logreg",
+        "worst_pr_auc": 0.7399,
+        "median_pr_auc_across_22_models": 0.9161
+      },
+      "temporal_cutoff_2020/hACE2": {
+        "metric": "pr_auc",
+        "best_model_id": "plm_esm2_150m_logreg",
+        "best_pr_auc": 0.8929,
+        "best_roc_auc": 0.9328,
+        "best_mcc": 0.5966,
+        "worst_model_id": "homology_blosum62_knn3",
+        "worst_pr_auc": 0.6893,
+        "median_pr_auc_across_22_models": 0.8417
+      },
+      "temporal_cutoff_2022/hACE2": {
+        "metric": "pr_auc",
+        "best_model_id": "plm_esm2_650m_mlp",
+        "best_pr_auc": 1.0,
+        "best_roc_auc": 1.0,
+        "best_mcc": 0.0,
+        "worst_model_id": "homology_blosum62_knn3",
+        "worst_pr_auc": 0.0833,
+        "median_pr_auc_across_22_models": 0.2917
+      },
+      "sim_80/hACE2": {
+        "metric": "pr_auc",
+        "best_model_id": "plm_esm2_150m_logreg",
+        "best_pr_auc": 0.9255,
+        "best_roc_auc": 0.9313,
+        "best_mcc": 0.8042,
+        "worst_model_id": "seq_physchem_xgb",
+        "worst_pr_auc": 0.2291,
+        "median_pr_auc_across_22_models": 0.7497
+      },
+      "sim_70/hACE2": {
+        "metric": "pr_auc",
+        "best_model_id": "plm_esm2_650m_logreg",
+        "best_pr_auc": 0.4594,
+        "best_roc_auc": 0.7271,
+        "best_mcc": -0.03,
+        "worst_model_id": "seq_kmer3_tfidf_logreg",
+        "worst_pr_auc": 0.2086,
+        "median_pr_auc_across_22_models": 0.256
+      },
+      "sim_50/hACE2": {
+        "metric": "pr_auc",
+        "best_model_id": "plm_esm2_650m_mlp",
+        "best_pr_auc": 0.748,
+        "best_roc_auc": 0.8729,
+        "best_mcc": 0.5873,
+        "worst_model_id": "plm_esm2_150m_rbfsvm",
+        "worst_pr_auc": 0.2461,
+        "median_pr_auc_across_22_models": 0.3258
+      },
+      "clade_anchor_loco/hACE2": {
+        "metric": "pr_auc",
+        "best_model_id": "plm_esm2_150m_logreg",
+        "best_pr_auc": 0.9571,
+        "best_roc_auc": 0.975,
+        "best_mcc": 0.7032,
+        "worst_model_id": "seq_physchem_xgb",
+        "worst_pr_auc": 0.2595,
+        "median_pr_auc_across_22_models": 0.6153
+      },
+      "random_5fold/hDPP4": {
+        "metric": "pr_auc",
+        "best_model_id": "homology_blosum62_simkernel",
+        "best_pr_auc": 1.0,
+        "best_roc_auc": 1.0,
+        "best_mcc": 1.0,
+        "worst_model_id": "plm_esm1b_650m_rbfsvm",
+        "worst_pr_auc": 0.8487,
+        "median_pr_auc_across_22_models": 0.9159
+      },
+      "temporal_cutoff_2020/hDPP4": {
+        "metric": "pr_auc",
+        "best_model_id": "seq_physchem_rbfsvm",
+        "best_pr_auc": 1.0,
+        "best_roc_auc": 1.0,
+        "best_mcc": 1.0,
+        "worst_model_id": "plm_esm2_650m_logreg",
+        "worst_pr_auc": 0.4228,
+        "median_pr_auc_across_22_models": 0.9673
+      },
+      "temporal_cutoff_2022/hDPP4": {
+        "metric": "pr_auc",
+        "best_model_id": "seq_physchem_logreg",
+        "best_pr_auc": 1.0,
+        "best_roc_auc": 1.0,
+        "best_mcc": 1.0,
+        "worst_model_id": "plm_esm2_650m_mlp",
+        "worst_pr_auc": 0.7167,
+        "median_pr_auc_across_22_models": 0.9389
+      },
+      "sim_80/hDPP4": {
+        "metric": "pr_auc",
+        "best_model_id": "homology_blosum62_simkernel",
+        "best_pr_auc": 1.0,
+        "best_roc_auc": 1.0,
+        "best_mcc": 1.0,
+        "worst_model_id": "plm_esm2_650m_logreg",
+        "worst_pr_auc": 0.5103,
+        "median_pr_auc_across_22_models": 0.8123
+      },
+      "sim_70/hDPP4": {
+        "metric": "pr_auc",
+        "best_model_id": "homology_blosum62_simkernel",
+        "best_pr_auc": 0.9283,
+        "best_roc_auc": 0.9917,
+        "best_mcc": 0.5598,
+        "worst_model_id": "plm_esm2_150m_logreg",
+        "worst_pr_auc": 0.0702,
+        "median_pr_auc_across_22_models": 0.1321
+      },
+      "hdpp4_merbeco_subclade/hDPP4": {
+        "metric": "pr_auc",
+        "best_model_id": "seq_physchem_rbfsvm",
+        "best_pr_auc": 0.9343,
+        "best_roc_auc": 0.9575,
+        "best_mcc": 0.0,
+        "worst_model_id": "plm_esm2_8m_logreg",
+        "worst_pr_auc": 0.1286,
+        "median_pr_auc_across_22_models": 0.1756
+      },
+      "hdpp4_non_merbeco_specificity/hDPP4": {
+        "metric": "specificity",
+        "best_model_id": "plm_esm2_8m_mlp",
+        "best_value": 1.0,
+        "worst_model_id": "seq_physchem_xgb",
+        "worst_value": 0.0606,
+        "n_perfect_specificity_models": 14
+      }
+    },
+    "family_shift_summary": {
+      "alignment_homology": {
+        "n_models": 2,
+        "hACE2_random_mean_pr_auc": 0.8549,
+        "hACE2_sim80_mean_pr_auc": 0.4319,
+        "hACE2_sim50_mean_pr_auc": 0.3112,
+        "hACE2_clade_loco_mean_pr_auc": 0.5394,
+        "hACE2_delta_sim80_minus_random": -0.423,
+        "hDPP4_random_mean_pr_auc": 1.0,
+        "hDPP4_sim80_mean_pr_auc": 1.0,
+        "hDPP4_sim70_mean_pr_auc": 0.7153,
+        "hDPP4_subclade_mean_pr_auc": 0.2285,
+        "hDPP4_non_merbeco_mean_specificity": 0.9394
+      },
+      "classical_tabular": {
+        "n_models": 4,
+        "hACE2_random_mean_pr_auc": 0.8942,
+        "hACE2_sim80_mean_pr_auc": 0.2775,
+        "hACE2_sim50_mean_pr_auc": 0.3319,
+        "hACE2_clade_loco_mean_pr_auc": 0.3338,
+        "hACE2_delta_sim80_minus_random": -0.6167,
+        "hDPP4_random_mean_pr_auc": 0.9931,
+        "hDPP4_sim80_mean_pr_auc": 0.9113,
+        "hDPP4_sim70_mean_pr_auc": 0.383,
+        "hDPP4_subclade_mean_pr_auc": 0.371,
+        "hDPP4_non_merbeco_mean_specificity": 0.7652
+      },
+      "plm_esm1b": {
+        "n_models": 3,
+        "hACE2_random_mean_pr_auc": 0.9414,
+        "hACE2_sim80_mean_pr_auc": 0.7808,
+        "hACE2_sim50_mean_pr_auc": 0.3422,
+        "hACE2_clade_loco_mean_pr_auc": 0.6523,
+        "hACE2_delta_sim80_minus_random": -0.1606,
+        "hDPP4_random_mean_pr_auc": 0.8692,
+        "hDPP4_sim80_mean_pr_auc": 0.8051,
+        "hDPP4_sim70_mean_pr_auc": 0.0978,
+        "hDPP4_subclade_mean_pr_auc": 0.2247,
+        "hDPP4_non_merbeco_mean_specificity": 0.9899
+      },
+      "plm_esm2": {
+        "n_models": 9,
+        "hACE2_random_mean_pr_auc": 0.9373,
+        "hACE2_sim80_mean_pr_auc": 0.8908,
+        "hACE2_sim50_mean_pr_auc": 0.4818,
+        "hACE2_clade_loco_mean_pr_auc": 0.7822,
+        "hACE2_delta_sim80_minus_random": -0.0465,
+        "hDPP4_random_mean_pr_auc": 0.91,
+        "hDPP4_sim80_mean_pr_auc": 0.7267,
+        "hDPP4_sim70_mean_pr_auc": 0.0991,
+        "hDPP4_subclade_mean_pr_auc": 0.2363,
+        "hDPP4_non_merbeco_mean_specificity": 0.8451
+      },
+      "plm_prott5": {
+        "n_models": 3,
+        "hACE2_random_mean_pr_auc": 0.8206,
+        "hACE2_sim80_mean_pr_auc": 0.4231,
+        "hACE2_sim50_mean_pr_auc": 0.3679,
+        "hACE2_clade_loco_mean_pr_auc": 0.4278,
+        "hACE2_delta_sim80_minus_random": -0.3976,
+        "hDPP4_random_mean_pr_auc": 0.904,
+        "hDPP4_sim80_mean_pr_auc": 0.7891,
+        "hDPP4_sim70_mean_pr_auc": 0.1517,
+        "hDPP4_subclade_mean_pr_auc": 0.1586,
+        "hDPP4_non_merbeco_mean_specificity": 0.9798
+      },
+      "sequence_ngram": {
+        "n_models": 1,
+        "hACE2_random_mean_pr_auc": 0.8966,
+        "hACE2_sim80_mean_pr_auc": 0.2914,
+        "hACE2_sim50_mean_pr_auc": 0.719,
+        "hACE2_clade_loco_mean_pr_auc": 0.6272,
+        "hACE2_delta_sim80_minus_random": -0.6052,
+        "hDPP4_random_mean_pr_auc": 1.0,
+        "hDPP4_sim80_mean_pr_auc": 0.9889,
+        "hDPP4_sim70_mean_pr_auc": 0.5766,
+        "hDPP4_subclade_mean_pr_auc": 0.1872,
+        "hDPP4_non_merbeco_mean_specificity": 1.0
+      }
+    }
+  }
+}

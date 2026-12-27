@@ -1,0 +1,18 @@
+2026-12-26 18:18:57,622 | INFO | Loaded 87 locked RBDs and 79 verified folds (v1.1); starting 7 baselines...
+2026-12-26 18:18:58,109 | INFO | Baseline homology_blosum62_knn3       | seeds=[42] | folds= 79 | preds=1147 | 0.47s
+2026-12-26 18:18:58,602 | INFO | Baseline homology_blosum62_simkernel  | seeds=[42] | folds= 79 | preds=1147 | 0.49s
+2026-12-26 18:18:59,510 | INFO | Baseline seq_physchem_logreg          | seeds=[42] | folds= 79 | preds=1147 | 0.91s
+2026-12-26 18:19:50,360 | INFO | Baseline seq_physchem_rf              | seeds=[42, 43, 44] | folds=237 | preds=3441 | 50.85s
+2026-12-26 18:20:01,785 | INFO | Baseline seq_physchem_xgb             | seeds=[42, 43, 44] | folds=237 | preds=3441 | 11.43s
+2026-12-26 18:20:03,087 | INFO | Baseline seq_physchem_rbfsvm          | seeds=[42] | folds= 79 | preds=1147 | 1.30s
+2026-12-26 18:20:04,252 | INFO | Baseline seq_kmer3_tfidf_logreg       | seeds=[42] | folds= 79 | preds=1147 | 1.17s
+2026-12-26 18:22:56,092 | INFO | Loaded 87 locked RBDs and 79 verified folds (v1.1); starting 7 baselines...
+2026-12-26 18:22:56,167 | INFO | Baseline homology_blosum62_knn3       | seeds=[42] | folds= 79 | preds=1147 | 0.06s
+2026-12-26 18:22:56,213 | INFO | Baseline homology_blosum62_simkernel  | seeds=[42] | folds= 79 | preds=1147 | 0.05s
+2026-12-26 18:22:56,707 | INFO | Baseline seq_physchem_logreg          | seeds=[42] | folds= 79 | preds=1147 | 0.49s
+2026-12-26 18:23:46,372 | INFO | Baseline seq_physchem_rf              | seeds=[42, 43, 44] | folds=237 | preds=3441 | 49.66s
+2026-12-26 18:23:57,034 | INFO | Baseline seq_physchem_xgb             | seeds=[42, 43, 44] | folds=237 | preds=3441 | 10.66s
+2026-12-26 18:23:57,929 | INFO | Baseline seq_physchem_rbfsvm          | seeds=[42] | folds= 79 | preds=1147 | 0.89s
+2026-12-26 18:23:58,675 | INFO | Baseline seq_kmer3_tfidf_logreg       | seeds=[42] | folds= 79 | preds=1147 | 0.75s
+2026-12-26 18:24:23,305 | INFO | Computed pooled OOF + stratified bootstrap (2000 resamples) summary (98 rows) in 24.63s.
+2026-12-26 18:24:23,434 | INFO | Checkpoint 4.2 complete: 869 fold runs, 98 OOF summary rows written to results.

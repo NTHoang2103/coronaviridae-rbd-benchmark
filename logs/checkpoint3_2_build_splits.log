@@ -1,0 +1,6 @@
+2026-12-26 17:41:06,460 | INFO | Checkpoint 3.2 locked split generation complete (v1.1).
+2026-12-26 17:41:06,460 | INFO | Total folds generated: 79 | By protocol: {'random_stratified': 50, 'sequence_similarity': 18, 'temporal': 4, 'clade_held_out': 7}
+2026-12-26 17:41:06,461 | INFO | Infeasible protocols explicitly logged: 2 (['sequence_similarity/sim_50/hDPP4', 'clade_held_out/clade_anchor_loco/hDPP4'])
+2026-12-26 17:43:05,388 | INFO | Checkpoint 3.2 locked split generation complete (v1.1).
+2026-12-26 17:43:05,389 | INFO | Total folds generated: 79 | By protocol: {'random_stratified': 50, 'sequence_similarity': 18, 'temporal': 4, 'clade_held_out': 7}
+2026-12-26 17:43:05,389 | INFO | Infeasible protocols explicitly logged: 2 (['sequence_similarity/sim_50/hDPP4', 'clade_held_out/clade_anchor_loco/hDPP4'])

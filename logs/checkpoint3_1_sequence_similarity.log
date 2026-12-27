@@ -1,0 +1,6 @@
+2026-12-26 17:36:13,022 | INFO | Checkpoint 3.1 exact BLOSUM62 similarity matrix & clustering complete (v1.1).
+2026-12-26 17:36:13,022 | INFO | Sequences: 87 | Unique pairs: 3741 | Nearest-neighbor identity: min=0.4638 median=0.9731 max=0.9958
+2026-12-26 17:36:13,022 | INFO | Threshold 50% -> all=6 clusters | hACE2=6 clusters (4 pos) | hDPP4=5 clusters (1 pos) | max_inter=0.4638
+2026-12-26 17:36:13,022 | INFO | Threshold 70% -> all=11 clusters | hACE2=11 clusters (4 pos) | hDPP4=10 clusters (2 pos) | max_inter=0.6833
+2026-12-26 17:36:13,022 | INFO | Threshold 80% -> all=24 clusters | hACE2=20 clusters (6 pos) | hDPP4=20 clusters (4 pos) | max_inter=0.7917
+2026-12-26 17:36:13,022 | INFO | Threshold 90% -> all=32 clusters | hACE2=24 clusters (7 pos) | hDPP4=28 clusters (5 pos) | max_inter=0.8979

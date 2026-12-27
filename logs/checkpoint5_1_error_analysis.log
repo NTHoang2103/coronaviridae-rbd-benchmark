@@ -1,0 +1,2 @@
+2026-12-26 20:51:19,443 | INFO | Loaded 41292 predictions and 308 OOF summaries for Checkpoint 5.1 analysis (v1.1).
+2026-12-26 20:51:22,091 | INFO | Checkpoint 5.1 complete: shifts=192 | correlations=333 | strata=1278 | hard_cases=484

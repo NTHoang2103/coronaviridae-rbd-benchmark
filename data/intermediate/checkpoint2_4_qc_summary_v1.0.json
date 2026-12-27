@@ -1,0 +1,68 @@
+{
+  "dataset_version": "v1.0",
+  "total_sequence_records": 177,
+  "records_by_status": {
+    "ACCEPTED": 156,
+    "QUARANTINED": 2,
+    "REVIEW": 19
+  },
+  "records_by_mapping_status": {
+    "ALIGNED_VERIFIED": 133,
+    "EXACT": 24,
+    "REVIEW": 20
+  },
+  "records_by_repository": {
+    "GISAID": 2,
+    "GenBank": 142,
+    "GenBase": 1,
+    "LITERATURE_CONSENSUS": 1,
+    "NGDC_GWH": 1,
+    "RefSeq": 30
+  },
+  "sars2_variant_records": 0,
+  "non_empty_sequence_records_in_duplicate_mapping": 171,
+  "empty_sequence_review_records": 6,
+  "empty_sequence_record_ids": [
+    "W05-BANAL_52",
+    "W05-BANAL_103",
+    "W05-BANAL_236",
+    "W06-GUO-Pangolin_CoV_GD",
+    "W06-GUO-Pangolin_CoV_GX",
+    "W06-GUO-RaTG15"
+  ],
+  "unique_nonempty_rbd_sequences_total": 98,
+  "unique_accepted_rbd_sequences": 83,
+  "unique_review_rbd_sequences": 13,
+  "unique_quarantined_rbd_sequences": 2,
+  "duplicate_clusters_size_ge_2": 42,
+  "largest_duplicate_cluster_size": 9,
+  "mixed_anchor_clusters": [],
+  "mixed_status_clusters": [],
+  "review_fragment_substrings_of_accepted_rbds": [],
+  "accepted_distribution_by_anchor": {
+    "ALPHA_NL63": {
+      "unique_accepted_rbds": 2,
+      "total_accepted_records": 6,
+      "min_rbd_length": 136,
+      "max_rbd_length": 138
+    },
+    "MERBECO_MERS": {
+      "unique_accepted_rbds": 45,
+      "total_accepted_records": 64,
+      "min_rbd_length": 224,
+      "max_rbd_length": 259
+    },
+    "SARBECO_CLADE1A_SARS1": {
+      "unique_accepted_rbds": 34,
+      "total_accepted_records": 76,
+      "min_rbd_length": 204,
+      "max_rbd_length": 222
+    },
+    "SARBECO_CLADE1B_SARS2": {
+      "unique_accepted_rbds": 2,
+      "total_accepted_records": 10,
+      "min_rbd_length": 223,
+      "max_rbd_length": 223
+    }
+  }
+}

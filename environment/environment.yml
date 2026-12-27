@@ -1,0 +1,11 @@
+name: coronaviridae-rbd-benchmark
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11.4
+  - pip
+  - pip:
+      - -r requirements-core.txt
+      # Uncomment below to also install PyTorch + HuggingFace transformers for pLM extraction:
+      # - -r requirements-plm.txt

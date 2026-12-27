@@ -1,0 +1,417 @@
+dataset_version,protocol,variant,target_receptor,repeat_seed,fold_id,evaluation_mode,unique_rbd_sequence_id,label,role,group_key
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_01ff68472da8,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_06edace78cbd,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_150aa32c2feb,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_21032b4c53c3,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_282187cc8117,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_2f90171b06dc,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_390ca2d8996d,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_418420b8136a,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_41c0a6d05829,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_428a43a47f9f,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_4c82016b5210,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_4e3ebcfb18bf,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_50212bf9f70f,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_57784e4fbad2,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_5cee3b0f97fb,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_5dedf78bb096,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_5fec971a74d0,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_600c113e37c3,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_682fa4bbdda9,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_68d4934ef9f5,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_782d54d2232f,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_795a53ab437d,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_7c3868115056,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_7d2ad686dbae,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_8003d97cf35f,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_8f7399eceef1,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_97bbee2183cb,1,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_af5ee94d7b88,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_b084d1764f89,0,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_b2e1376e8e1a,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_b69300d2ef31,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_bc41deabecd9,1,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_bf1754f3f3b2,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_c057c0ab9e98,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_c571b196f2d1,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_ce00f253672b,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_d789c3da3783,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_daf53a10f49e,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_db64ce1d1946,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_dbecca3b628d,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_e39fa8cc1977,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_ec28e4a85236,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_edf7804b2902,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_fa6b4e0ef292,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_fdd3751dc726,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_50266a5e56a6,1,test,ALPHA_NL63
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_ALPHA_NL63,high_variance_single_positive,RBD_7780f153bf0f,0,test,ALPHA_NL63
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_01ff68472da8,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_06edace78cbd,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_150aa32c2feb,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_21032b4c53c3,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_282187cc8117,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_390ca2d8996d,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_418420b8136a,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_41c0a6d05829,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_428a43a47f9f,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_4c82016b5210,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_50212bf9f70f,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_50266a5e56a6,1,train,ALPHA_NL63
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_5cee3b0f97fb,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_5dedf78bb096,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_600c113e37c3,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_682fa4bbdda9,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_68d4934ef9f5,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_7780f153bf0f,0,train,ALPHA_NL63
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_795a53ab437d,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_7c3868115056,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_7d2ad686dbae,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_8f7399eceef1,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_af5ee94d7b88,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_b084d1764f89,0,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_bf1754f3f3b2,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_c057c0ab9e98,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_ce00f253672b,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_db64ce1d1946,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_e39fa8cc1977,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_edf7804b2902,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_fdd3751dc726,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_2f90171b06dc,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_4e3ebcfb18bf,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_57784e4fbad2,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_5fec971a74d0,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_782d54d2232f,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_8003d97cf35f,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_97bbee2183cb,1,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_b2e1376e8e1a,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_b69300d2ef31,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_bc41deabecd9,1,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_c571b196f2d1,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_d789c3da3783,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_daf53a10f49e,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_dbecca3b628d,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_ec28e4a85236,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_MERBECO_MERS,standard_binary,RBD_fa6b4e0ef292,0,test,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_282187cc8117,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_2f90171b06dc,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_418420b8136a,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_4c82016b5210,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_4e3ebcfb18bf,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_50266a5e56a6,1,train,ALPHA_NL63
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_57784e4fbad2,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_5fec971a74d0,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_682fa4bbdda9,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_7780f153bf0f,0,train,ALPHA_NL63
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_782d54d2232f,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_8003d97cf35f,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_97bbee2183cb,1,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_af5ee94d7b88,1,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_b084d1764f89,0,train,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_b2e1376e8e1a,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_b69300d2ef31,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_bc41deabecd9,1,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_c571b196f2d1,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_d789c3da3783,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_daf53a10f49e,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_dbecca3b628d,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_ec28e4a85236,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_fa6b4e0ef292,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_01ff68472da8,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_06edace78cbd,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_150aa32c2feb,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_21032b4c53c3,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_390ca2d8996d,1,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_41c0a6d05829,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_428a43a47f9f,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_50212bf9f70f,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_5cee3b0f97fb,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_5dedf78bb096,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_600c113e37c3,1,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_68d4934ef9f5,1,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_795a53ab437d,1,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_7c3868115056,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_7d2ad686dbae,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_8f7399eceef1,1,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_bf1754f3f3b2,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_c057c0ab9e98,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_ce00f253672b,1,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_db64ce1d1946,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_e39fa8cc1977,1,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_edf7804b2902,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1A_SARS1,standard_binary,RBD_fdd3751dc726,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_01ff68472da8,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_06edace78cbd,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_150aa32c2feb,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_21032b4c53c3,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_2f90171b06dc,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_390ca2d8996d,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_41c0a6d05829,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_428a43a47f9f,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_4e3ebcfb18bf,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_50212bf9f70f,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_50266a5e56a6,1,train,ALPHA_NL63
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_57784e4fbad2,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_5cee3b0f97fb,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_5dedf78bb096,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_5fec971a74d0,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_600c113e37c3,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_68d4934ef9f5,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_7780f153bf0f,0,train,ALPHA_NL63
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_782d54d2232f,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_795a53ab437d,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_7c3868115056,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_7d2ad686dbae,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_8003d97cf35f,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_8f7399eceef1,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_97bbee2183cb,1,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_b2e1376e8e1a,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_b69300d2ef31,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_bc41deabecd9,1,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_bf1754f3f3b2,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_c057c0ab9e98,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_c571b196f2d1,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_ce00f253672b,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_d789c3da3783,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_daf53a10f49e,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_db64ce1d1946,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_dbecca3b628d,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_e39fa8cc1977,1,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_ec28e4a85236,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_edf7804b2902,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_fa6b4e0ef292,0,train,MERBECO_MERS
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_fdd3751dc726,0,train,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_282187cc8117,1,test,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_418420b8136a,1,test,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_4c82016b5210,1,test,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_682fa4bbdda9,1,test,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_af5ee94d7b88,1,test,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,clade_anchor_loco,hACE2,0,clade_SARBECO_CLADE1B_SARS2,high_variance_single_negative,RBD_b084d1764f89,0,test,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_01ff68472da8,0,train,Sarbecovirus (Clade 3)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_06edace78cbd,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_0732430364d7,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_082d27d7b071,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_0ba9b944b7ad,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_150aa32c2feb,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_15fdf50dc86c,0,train,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_1941d2ec6bdc,0,train,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_1ce96867d237,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_206ba383def5,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_21032b4c53c3,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_2a87cb32d2b6,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_2f90171b06dc,1,train,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_36a9a25b9ac7,0,train,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_390ca2d8996d,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_428a43a47f9f,0,train,Sarbecovirus (Clade 3)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_462095fa9e1e,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_4e3ebcfb18bf,0,train,Merbecovirus (MOW15-22 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_4e466f596619,0,train,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_50212bf9f70f,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_57784e4fbad2,0,train,Merbecovirus (MOW15-22 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_59880904a51b,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_5cee3b0f97fb,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_5dedf78bb096,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_600c113e37c3,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_6142b44a5776,1,train,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_68d4934ef9f5,0,train,Sarbecovirus (Clade 3)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_7780f153bf0f,0,train,Duvinacovirus (HCoV-229E)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_795a53ab437d,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_7b199d42d5e9,0,train,Sarbecovirus (Clade 1b)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_7c3868115056,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_7d2ad686dbae,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_8003d97cf35f,0,train,Merbecovirus (ErinCoV/HKU31)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_8165e5969a80,0,train,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_8f7399eceef1,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_ab074059cd3b,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_adf8440d25b4,0,train,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_b69300d2ef31,1,train,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_bf1754f3f3b2,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_ce00f253672b,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_d06e081207bd,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_d3c25370c39e,1,train,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_d9041b4b3359,1,train,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_db64ce1d1946,0,train,Sarbecovirus (Clade 3)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_e39fa8cc1977,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_e47c6fa239cd,1,train,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_e66394c7b8ef,0,train,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_e9bcff4b31d1,1,train,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_edf7804b2902,0,train,Sarbecovirus (Clade 3)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_f8f8cda4ef64,0,train,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_fbe82f1a26c4,1,train,Merbecovirus (HKU4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_fdd3751dc726,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_23ff1d38aa8f,0,test,Merbecovirus (HKU25 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_2adbba860bc3,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_3c5f6a9921d1,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_4298294fa403,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_44161d6fc16b,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_4c51587a8c96,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_537a66b1881c,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_5fec971a74d0,0,test,Merbecovirus (HKU25 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_6f6d0c108385,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_782d54d2232f,0,test,Merbecovirus (HKU25 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_8a3b41e92bab,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_96373dfafce3,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_97bbee2183cb,0,test,Merbecovirus (HKU5 lineage 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_b45bde3747cc,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_bc41deabecd9,0,test,Merbecovirus (NeoCoV)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_c571b196f2d1,0,test,Merbecovirus (HKU5 lineage 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_c67bb0ea50d5,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_d789c3da3783,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_dbecca3b628d,0,test,Merbecovirus (HKU5)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_e016fd672e37,0,test,Merbecovirus (NeoCoV)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_e4c968c70ed9,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_ec28e4a85236,1,test,Merbecovirus
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_edde83542723,0,test,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_MERS_lineage,high_variance_single_positive,RBD_fa6b4e0ef292,0,test,Merbecovirus (HKU25 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_01ff68472da8,0,train,Sarbecovirus (Clade 3)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_06edace78cbd,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_0732430364d7,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_082d27d7b071,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_0ba9b944b7ad,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_150aa32c2feb,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_1ce96867d237,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_206ba383def5,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_21032b4c53c3,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_23ff1d38aa8f,0,train,Merbecovirus (HKU25 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_2a87cb32d2b6,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_2adbba860bc3,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_390ca2d8996d,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_3c5f6a9921d1,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_428a43a47f9f,0,train,Sarbecovirus (Clade 3)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_4298294fa403,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_44161d6fc16b,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_462095fa9e1e,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_4c51587a8c96,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_50212bf9f70f,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_537a66b1881c,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_59880904a51b,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_5cee3b0f97fb,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_5dedf78bb096,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_5fec971a74d0,0,train,Merbecovirus (HKU25 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_600c113e37c3,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_68d4934ef9f5,0,train,Sarbecovirus (Clade 3)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_6f6d0c108385,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_7780f153bf0f,0,train,Duvinacovirus (HCoV-229E)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_782d54d2232f,0,train,Merbecovirus (HKU25 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_795a53ab437d,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_7b199d42d5e9,0,train,Sarbecovirus (Clade 1b)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_7c3868115056,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_7d2ad686dbae,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_8a3b41e92bab,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_8f7399eceef1,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_96373dfafce3,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_97bbee2183cb,0,train,Merbecovirus (HKU5 lineage 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_ab074059cd3b,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_b45bde3747cc,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_bc41deabecd9,0,train,Merbecovirus (NeoCoV)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_bf1754f3f3b2,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_c571b196f2d1,0,train,Merbecovirus (HKU5 lineage 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_c67bb0ea50d5,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_ce00f253672b,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_d06e081207bd,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_d789c3da3783,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_db64ce1d1946,0,train,Sarbecovirus (Clade 3)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_dbecca3b628d,0,train,Merbecovirus (HKU5)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_e016fd672e37,0,train,Merbecovirus (NeoCoV)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_e39fa8cc1977,0,train,Sarbecovirus (Clade 1a)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_e4c968c70ed9,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_ec28e4a85236,1,train,Merbecovirus
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_edde83542723,0,train,Merbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_edf7804b2902,0,train,Sarbecovirus (Clade 3)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_fa6b4e0ef292,0,train,Merbecovirus (HKU25 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_fdd3751dc726,0,train,Sarbecovirus (Clade 2)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_15fdf50dc86c,0,test,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_1941d2ec6bdc,0,test,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_2f90171b06dc,1,test,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_36a9a25b9ac7,0,test,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_4e3ebcfb18bf,0,test,Merbecovirus (MOW15-22 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_4e466f596619,0,test,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_57784e4fbad2,0,test,Merbecovirus (MOW15-22 clade)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_6142b44a5776,1,test,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_8003d97cf35f,0,test,Merbecovirus (ErinCoV/HKU31)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_8165e5969a80,0,test,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_adf8440d25b4,0,test,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_b69300d2ef31,1,test,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_d3c25370c39e,1,test,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_d9041b4b3359,1,test,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_e47c6fa239cd,1,test,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_e66394c7b8ef,0,test,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_e9bcff4b31d1,1,test,Merbecovirus (Clade 1)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_f8f8cda4ef64,0,test,Merbecovirus (Clade 4)
+v1.1,clade_held_out,hdpp4_merbeco_subclade,hDPP4,0,hdpp4_merbeco_HKU4_lineage,standard_binary,RBD_fbe82f1a26c4,1,test,Merbecovirus (HKU4)
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_15fdf50dc86c,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_1941d2ec6bdc,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_23ff1d38aa8f,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_2adbba860bc3,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_2f90171b06dc,1,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_36a9a25b9ac7,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_3c5f6a9921d1,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_4298294fa403,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_44161d6fc16b,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_4c51587a8c96,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_4e3ebcfb18bf,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_4e466f596619,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_537a66b1881c,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_57784e4fbad2,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_5fec971a74d0,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_6142b44a5776,1,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_6f6d0c108385,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_782d54d2232f,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_8003d97cf35f,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_8165e5969a80,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_8a3b41e92bab,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_96373dfafce3,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_97bbee2183cb,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_adf8440d25b4,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_b45bde3747cc,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_b69300d2ef31,1,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_bc41deabecd9,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_c571b196f2d1,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_c67bb0ea50d5,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_d3c25370c39e,1,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_d789c3da3783,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_d9041b4b3359,1,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_dbecca3b628d,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_e016fd672e37,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_e47c6fa239cd,1,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_e4c968c70ed9,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_e66394c7b8ef,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_e9bcff4b31d1,1,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_ec28e4a85236,1,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_edde83542723,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_f8f8cda4ef64,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_fa6b4e0ef292,0,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_fbe82f1a26c4,1,train,MERBECO_MERS
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_01ff68472da8,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_06edace78cbd,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_0732430364d7,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_082d27d7b071,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_0ba9b944b7ad,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_150aa32c2feb,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_1ce96867d237,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_206ba383def5,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_21032b4c53c3,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_2a87cb32d2b6,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_390ca2d8996d,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_428a43a47f9f,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_462095fa9e1e,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_50212bf9f70f,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_59880904a51b,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_5cee3b0f97fb,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_5dedf78bb096,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_600c113e37c3,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_68d4934ef9f5,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_7780f153bf0f,0,test,ALPHA_NL63
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_795a53ab437d,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_7b199d42d5e9,0,test,SARBECO_CLADE1B_SARS2
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_7c3868115056,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_7d2ad686dbae,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_8f7399eceef1,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_ab074059cd3b,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_bf1754f3f3b2,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_ce00f253672b,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_d06e081207bd,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_db64ce1d1946,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_e39fa8cc1977,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_edf7804b2902,0,test,SARBECO_CLADE1A_SARS1
+v1.1,clade_held_out,hdpp4_non_merbeco_specificity,hDPP4,0,hdpp4_non_merbeco_specificity,negative_only_specificity,RBD_fdd3751dc726,0,test,SARBECO_CLADE1A_SARS1

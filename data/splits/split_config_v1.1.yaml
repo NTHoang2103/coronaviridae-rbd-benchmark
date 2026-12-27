@@ -1,0 +1,172 @@
+# Locked Phase 3 Split & Leakage Audit Configuration (v1.1)
+# Pre-registered at Checkpoint 3.1 before generating any split indices (Checkpoint 3.2).
+# Strictly inherits Gate 1 (DEC-01..DEC-12) and Gate 2 approved dataset v1.1.
+
+config_version: "v1.1"
+created_date: "2026-12-26"
+governing_decisions:
+  - "DEC-02"  # Retrospective evaluation only on published wet-lab records
+  - "DEC-07"  # Strict consensus binary masking per receptor (exclude NA/CONFLICT per target)
+  - "DEC-08"  # 4 clade-specific structural anchors
+  - "DEC-09"  # Exact duplicate grouping via unique_rbd_sequence_id
+  - "DEC-11"  # Versioned immutable split configs and indices
+  - "DEC-12"  # Neutral terminology: reference-database similarity / potential exposure proxy
+
+dataset:
+  version: "v1.1"
+  benchmark_csv: "data/processed/coronaviridae_rbd_benchmark_v1.1.csv"
+  benchmark_csv_sha256: "8362a387fff79aba86376351b01ef0fcfd9c6c996da183a671e1987935c51a87"
+  benchmark_fasta: "data/processed/coronaviridae_rbd_benchmark_v1.1.fasta"
+  benchmark_fasta_sha256: "d2e3408ab1b2ad01e3111b043de41cda073a9d0d1bb37b8c17ac678bcff991e4"
+  duplicate_mapping_csv: "data/processed/duplicate_mapping.csv"
+  duplicate_mapping_sha256: "0de99e3d5b90a45e77fd44661798c67a4373b79d3906e5a973d670f71e3d4637"
+  n_unique_rbds: 87
+  targets:
+    hACE2:
+      label_column: "binds_hACE2"
+      valid_binary_values: ["0", "1"]
+      expected_n: 47
+      expected_positive: 15
+      expected_negative: 32
+    hDPP4:
+      label_column: "binds_hDPP4"
+      valid_binary_values: ["0", "1"]
+      expected_n: 76
+      expected_positive: 9
+      expected_negative: 67
+
+environment_pinned:
+  python: "3.11.4"
+  biopython: "1.88"
+  scikit_learn: "1.7.2"
+  numpy: "2.2.6"
+  scipy: "1.16.3"
+
+sequence_similarity_clustering:
+  tool: "Bio.Align.PairwiseAligner"
+  mode: "global"
+  substitution_matrix: "BLOSUM62"
+  open_gap_score: -10.0
+  extend_gap_score: -0.5
+  identity_metric: "exact_matches / max(len_a, len_b)"
+  coverage_metric: "aligned_positions / max(len_a, len_b)"
+  linkage: "single_linkage_connected_components"
+  thresholds_computed: [0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90]
+  pairwise_identity_csv: "data/splits/pairwise_identity_v1.1.csv"
+  similarity_clusters_csv: "data/splits/similarity_clusters_v1.1.csv"
+
+protocols:
+  random_stratified:
+    description: "Deduplicated baseline: repeated StratifiedKFold on unique_rbd_sequence_id."
+    group_unit: "unique_rbd_sequence_id"
+    n_splits: 5
+    seeds: [42, 43, 44, 45, 46]
+    targets: ["hACE2", "hDPP4"]
+
+  sequence_similarity:
+    description: "Homology-disjoint StratifiedGroupKFold over single-linkage BLOSUM62 clusters."
+    primary:
+      threshold: 0.80
+      cluster_column: "cluster_80"
+      hACE2:
+        n_splits: 5
+        feasible: true
+      hDPP4:
+        n_splits: 4
+        feasible: true
+    secondary_stricter:
+      - threshold: 0.70
+        cluster_column: "cluster_70"
+        hACE2:
+          n_splits: 4
+          feasible: true
+        hDPP4:
+          n_splits: 2
+          feasible: true
+          note: "Separates MERS-CoV (1 pos) from HKU4 clade (8 pos) at <70% RBD identity."
+      - threshold: 0.50
+        cluster_column: "cluster_50"
+        hACE2:
+          n_splits: 3
+          feasible: true
+        hDPP4:
+          n_splits: 0
+          feasible: false
+          infeasibility_reason: "All 9 hDPP4-positive Merbecovirus RBDs collapse into 1 connected component at <=60% global identity."
+
+  temporal:
+    description: "Retrospective temporal cutoff on earliest_publication_year across duplicate cluster."
+    year_column: "earliest_publication_year"
+    primary:
+      name: "temporal_cutoff_2020"
+      train_max_year_inclusive: 2020
+      test_min_year_inclusive: 2021
+      targets: ["hACE2", "hDPP4"]
+    secondary_prospective_2025:
+      name: "temporal_cutoff_2022"
+      train_max_year_inclusive: 2022
+      test_min_year_inclusive: 2025
+      targets: ["hACE2", "hDPP4"]
+      caveats:
+        hACE2: "2025 test partition contains 1 positive (BtHKU5-CoV-2-441) and 11 negatives; report with high-variance caveat."
+
+  clade_held_out:
+    description: "Retrospective taxonomic generalization evaluated strictly on published wet-lab records."
+    hACE2:
+      grouping_column: "reference_anchor_id"
+      strategy: "leave_one_anchor_clade_out"
+      folds:
+        - fold_id: "clade_ALPHA_NL63"
+          held_out_values: ["ALPHA_NL63"]
+          note: "n=2 (1 pos HCoV-NL63, 1 neg HCoV-229E); beta-sandwich fold."
+        - fold_id: "clade_MERBECO_MERS"
+          held_out_values: ["MERBECO_MERS"]
+          note: "n=16 (2 pos NeoCoV/BtHKU5-CoV-2-441, 14 neg); convergent cross-subgenus ACE2 test."
+        - fold_id: "clade_SARBECO_CLADE1A_SARS1"
+          held_out_values: ["SARBECO_CLADE1A_SARS1"]
+          note: "n=23 (7 pos, 16 neg)."
+        - fold_id: "clade_SARBECO_CLADE1B_SARS2"
+          held_out_values: ["SARBECO_CLADE1B_SARS2"]
+          note: "n=6 (5 pos, 1 neg RaTG15)."
+    hDPP4:
+      full_anchor_loco_feasible: false
+      infeasibility_reason: "All 9 published hDPP4-positive RBDs belong exclusively to MERBECO_MERS; holding out MERBECO_MERS leaves 0 positive training samples."
+      strategy: "merbecovirus_subclade_and_cross_clade_specificity"
+      binary_folds:
+        - fold_id: "hdpp4_merbeco_MERS_lineage"
+          test_subclades:
+            - "Merbecovirus"
+            - "Merbecovirus (Clade 2)"
+            - "Merbecovirus (HKU5)"
+            - "Merbecovirus (HKU5 lineage 1)"
+            - "Merbecovirus (HKU5 lineage 2)"
+            - "Merbecovirus (HKU25 clade)"
+            - "Merbecovirus (NeoCoV)"
+          note: "Holds out MERS-CoV (1 pos) + coherent Clade 2 / HKU5 / HKU25 / NeoCoV negatives (n=24); trains on HKU4/Clade 1 (8 pos) + ErinCoV/MOW/non-Merbeco negatives (max train-test identity < 63.4%)."
+        - fold_id: "hdpp4_merbeco_HKU4_lineage"
+          test_subclades:
+            - "Merbecovirus (Clade 1)"
+            - "Merbecovirus (HKU4)"
+            - "Merbecovirus (Clade 4)"
+            - "Merbecovirus (ErinCoV/HKU31)"
+            - "Merbecovirus (MOW15-22 clade)"
+          note: "Holds out HKU4/Clade 1 (8 pos) + ErinCoV/Clade 4 & MOW15-22 negatives (n=19); trains on MERS-CoV (1 pos) + Clade 2/HKU5/HKU25/NeoCoV/non-Merbeco negatives (max train-test identity < 63.4%)."
+      negative_only_specificity_folds:
+        - fold_id: "hdpp4_non_merbeco_specificity"
+          test_anchors: ["SARBECO_CLADE1A_SARS1", "SARBECO_CLADE1B_SARS2", "ALPHA_NL63"]
+          note: "All 33 non-Merbecovirus hDPP4 records are negative (0 pos); evaluates false-positive rate / specificity only (ROC-AUC/PR-AUC undefined)."
+
+exposure_proxy_audit:
+  terminology_rule: "DEC-12"
+  allowed_labels:
+    - "reference-database similarity"
+    - "potential exposure proxy"
+  prohibited_claim_without_official_snapshot: "confirmed pretraining leakage"
+  query_mode: "lightweight_rest_api_no_bulk_dump"
+  public_apis:
+    - "NCBI E-utilities (GenBank/RefSeq release/create dates)"
+    - "UniProtKB & UniRef REST API (UniRef100/UniRef90/UniRef50 membership & dates)"
+  plm_reference_cutoffs_published:
+    ESM-1b: "2018-03 (UniRef50 UR50/S 2018_03, Rives et al. 2021)"
+    ProtT5: "2019-07 (BFD + UniRef50 2019, Elnaggar et al. 2022)"
+    ESM-2: "2021-04 (UniRef50/90 2021_04, Lin et al. 2023)"

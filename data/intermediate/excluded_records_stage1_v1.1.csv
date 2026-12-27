@@ -1,0 +1,101 @@
+record_id,source_id,virus_name,exclusion_rule_id,exclusion_reason,source_doi
+W01-ANC-01,SRC-W01,AncSarbecovirus_MAP,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-02,SRC-W01,AncSarbecovirus_altALL,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-03,SRC-W01,AncSarbecovirus_alt1_ins117ins118,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-04,SRC-W01,AncSarbecovirus_tree1,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-05,SRC-W01,AncEurAf_altALL,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-06,SRC-W01,AncEurAf_tree1,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-07,SRC-W01,AncAsia_MAP,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-08,SRC-W01,AncAsia_altALL,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-09,SRC-W01,AncAsia_tree1,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-10,SRC-W01,AncAsia_tree2,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-11,SRC-W01,AncClade2_MAP,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-12,SRC-W01,AncClade2_alt1_subs-only,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-13,SRC-W01,AncClade2_alt2_del1-only,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-14,SRC-W01,AncClade2_alt3_del2-only,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-15,SRC-W01,AncClade2_alt4_dels-only,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-16,SRC-W01,AncClade2_altALL,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-17,SRC-W01,AncClade2_tree2,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-18,SRC-W01,AncSARS2a_MAP,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-19,SRC-W01,AncSARS2a_altALL,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-20,SRC-W01,AncSARS2c_MAP,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-21,SRC-W01,AncSARS1a_MAP,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-22,SRC-W01,AncSARS1a_altALL,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-23,SRC-W01,AncSARS1a_tree1,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-24,SRC-W01,AncSARS1a_tree2,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-25,SRC-W01,AncSARS1c_MAP,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-26,SRC-W01,AncSARS-CoV-1_MAP,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W01-ANC-27,SRC-W01,AncSARS-CoV-1_altALL,DEC-04,Ancestral reconstructed sarbecovirus RBD excluded from natural benchmark.,10.1038/s41586-022-04464-z
+W04-UNRESCUED-Rf4075,SRC-W04,Rf4075,DEC-07,BAC clone failed to rescue in Vero E6; never directly measured for hACE2 binding/entry in Hu 2017.,10.1371/journal.ppat.1006698
+W04-UNRESCUED-Rs4081,SRC-W04,Rs4081,DEC-07,BAC clone failed to rescue in Vero E6; never directly measured for hACE2 binding/entry in Hu 2017.,10.1371/journal.ppat.1006698
+W04-UNRESCUED-Rs4085,SRC-W04,Rs4085,DEC-07,BAC clone failed to rescue in Vero E6; never directly measured for hACE2 binding/entry in Hu 2017.,10.1371/journal.ppat.1006698
+W04-UNRESCUED-Rs4235,SRC-W04,Rs4235,DEC-07,BAC clone failed to rescue in Vero E6; never directly measured for hACE2 binding/entry in Hu 2017.,10.1371/journal.ppat.1006698
+W04-UNRESCUED-As6526,SRC-W04,As6526,DEC-07,BAC clone failed to rescue in Vero E6; never directly measured for hACE2 binding/entry in Hu 2017.,10.1371/journal.ppat.1006698
+W04-UNRESCUED-Rp3,SRC-W04,Rp3,DEC-07,BAC clone failed to rescue in Vero E6; never directly measured for hACE2 binding/entry in Hu 2017.,10.1371/journal.ppat.1006698
+W05-UNTESTED-BANAL_116,SRC-W05,BANAL-116,DEC-07,Genomic sequence reported in Temmam 2022 without direct hACE2 wet-lab assay.,10.1038/s41586-022-04532-4
+W05-UNTESTED-BANAL_247,SRC-W05,BANAL-247,DEC-07,Genomic sequence reported in Temmam 2022 without direct hACE2 wet-lab assay.,10.1038/s41586-022-04532-4
+W09-ANC-001,SRC-W09,AncMerbeco1_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-002,SRC-W09,AncNeoGhEri_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-003,SRC-W09,AncNeoEri_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-004,SRC-W09,AncNeo_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-005,SRC-W09,AncEri_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-006,SRC-W09,AncMerbeco2_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-007,SRC-W09,AncMerbeco3_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-008,SRC-W09,AncHKU25HKU5_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-009,SRC-W09,AncHKU25_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-010,SRC-W09,AncHKU25a_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-011,SRC-W09,AncHKU25b_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-012,SRC-W09,AncHKU25c_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-013,SRC-W09,AncHKU25d_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-014,SRC-W09,AncHKU25e_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-015,SRC-W09,AncHKU25f_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-016,SRC-W09,AncHKU25g_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-017,SRC-W09,AncHKU25h_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-018,SRC-W09,AncHKU5_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-019,SRC-W09,AncHKU5a_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-020,SRC-W09,AncHKU5b_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-021,SRC-W09,AncMERSHKU4_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-022,SRC-W09,AncHKU4_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-023,SRC-W09,AncHKU4a_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-024,SRC-W09,AncHKU4b_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-025,SRC-W09,AncHKU4c_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-026,SRC-W09,AncHKU4d_MAP,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-027,SRC-W09,AncMerbeco1_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-028,SRC-W09,AncNeoGhEri_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-029,SRC-W09,AncNeoEri_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-030,SRC-W09,AncNeo_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-031,SRC-W09,AncEri_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-032,SRC-W09,AncMerbeco2_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-033,SRC-W09,AncMerbeco3_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-034,SRC-W09,AncHKU25HKU5_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-035,SRC-W09,AncHKU25_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-036,SRC-W09,AncHKU25a_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-037,SRC-W09,AncHKU25b_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-038,SRC-W09,AncHKU25c_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-039,SRC-W09,AncHKU25d_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-040,SRC-W09,AncHKU25e_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-041,SRC-W09,AncHKU25f_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-042,SRC-W09,AncHKU25g_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-043,SRC-W09,AncHKU25h_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-044,SRC-W09,AncHKU5_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-045,SRC-W09,AncHKU5a_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-046,SRC-W09,AncHKU5b_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-047,SRC-W09,AncMERSHKU4_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-048,SRC-W09,AncHKU4_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-049,SRC-W09,AncHKU4a_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-050,SRC-W09,AncHKU4b_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-051,SRC-W09,AncHKU4c_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ANC-052,SRC-W09,AncHKU4d_alt,DEC-04,Ancestral reconstructed Merbecovirus RBD in Park 2025 MERSr_phylo excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W09-ENG-HKU5-MUTANTS,SRC-W09,HKU5 engineered hACE2-adapting mutants (Park 2025),DEC-04,Engineered HKU5 point mutants designed to gain hACE2 binding excluded from natural benchmark.,10.1016/j.cell.2024.12.032
+W13-ENG-NeoCoV-T510F,SRC-W13,"NeoCoV T510F (engineered mutant, MOESM12)",DEC-04,Engineered single-point mutant NeoCoV T510F excluded from natural benchmark.,10.1038/s41586-022-05513-3
+W14-LUO2018-845-UNTESTED,SRC-W14,BtCoV/Ii/GD/2013-845 (MG021451.1),DEC-07,Sequenced in Luo 2018 without direct RBD binding assay (only 2014-422 was expressed in Luo 2018; 845/NL13845 is tested directly in SRC-W11).,10.1128/JVI.00116-18
+W15-HUYNH2012-JX537911,SRC-W15,ARCoV/NeCoV bat fragment (JX537911),DEC-07,Huynh 2012 bat sequences are replicase/RdRp fragments without Spike RBD or direct hACE2 assay.,10.1128/JVI.00906-12
+W15-HUYNH2012-JX537912,SRC-W15,ARCoV/NeCoV bat fragment (JX537912),DEC-07,Huynh 2012 bat sequences are replicase/RdRp fragments without Spike RBD or direct hACE2 assay.,10.1128/JVI.00906-12
+W15-HUYNH2012-JX537913,SRC-W15,ARCoV/NeCoV bat fragment (JX537913),DEC-07,Huynh 2012 bat sequences are replicase/RdRp fragments without Spike RBD or direct hACE2 assay.,10.1128/JVI.00906-12
+W15-HUYNH2012-JX537914,SRC-W15,ARCoV/NeCoV bat fragment (JX537914),DEC-07,Huynh 2012 bat sequences are replicase/RdRp fragments without Spike RBD or direct hACE2 assay.,10.1128/JVI.00906-12
+W15-TAO2017-KY073744,SRC-W15,Kenyan bat NL63/229E-like (KY073744),DEC-07,Tao 2017 is genomic surveillance only; no direct hACE2/hDPP4 wet-lab assay (cannot infer label from taxonomy).,10.1128/JVI.01953-16
+W15-TAO2017-KY073745,SRC-W15,Kenyan bat NL63/229E-like (KY073745),DEC-07,Tao 2017 is genomic surveillance only; no direct hACE2/hDPP4 wet-lab assay (cannot infer label from taxonomy).,10.1128/JVI.01953-16
+W15-TAO2017-KY073746,SRC-W15,Kenyan bat NL63/229E-like (KY073746),DEC-07,Tao 2017 is genomic surveillance only; no direct hACE2/hDPP4 wet-lab assay (cannot infer label from taxonomy).,10.1128/JVI.01953-16
+W15-TAO2017-KY073747,SRC-W15,Kenyan bat NL63/229E-like (KY073747),DEC-07,Tao 2017 is genomic surveillance only; no direct hACE2/hDPP4 wet-lab assay (cannot infer label from taxonomy).,10.1128/JVI.01953-16
+W15-TAO2017-KY073748,SRC-W15,Kenyan bat NL63/229E-like (KY073748),DEC-07,Tao 2017 is genomic surveillance only; no direct hACE2/hDPP4 wet-lab assay (cannot infer label from taxonomy).,10.1128/JVI.01953-16
+W16-CANDIDATE-EXCLUDED,SRC-W16,Jiang et al. 2024 HCoV pseudovirus panel (all 7 HCoVs),DEC-05,"Excluded after G2 full-text verification (PMC11894997) & user confirmation: no hDPP4 panel (0 mentions of DPP4/CD26); 293T-AF co-expresses furin; HCoV-OC43 and HCoV-HKU1 yielded zero infectious titer across all 17 cell lines (cannot serve as valid negative receptor controls); remaining 5 HCoVs are already covered by primary sources SRC-W07, SRC-W14, and SRC-W15.",10.1016/j.bsheal.2024.09.002

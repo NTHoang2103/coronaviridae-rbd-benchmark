@@ -1,0 +1,106 @@
+{
+  "dataset_version": "v1.1",
+  "benchmark_unique_rbds": 87,
+  "accepted_sequence_unique_rbds_total": 88,
+  "held_out_accepted_no_strict_binary_label": [
+    {
+      "unique_rbd_sequence_id": "RBD_5c2db269903f",
+      "representative_record_id": "W02-Rf1",
+      "virus_name": "Rf1",
+      "binds_hACE2": "CONFLICT",
+      "binds_hDPP4": "CONFLICT",
+      "reason": "held_out_of_main_benchmark_zero_strict_binary_labels_routed_to_review"
+    }
+  ],
+  "benchmark_by_genus": {
+    "Alphacoronavirus": 2,
+    "Betacoronavirus": 85
+  },
+  "benchmark_by_anchor": {
+    "ALPHA_NL63": 2,
+    "MERBECO_MERS": 45,
+    "SARBECO_CLADE1A_SARS1": 33,
+    "SARBECO_CLADE1B_SARS2": 7
+  },
+  "benchmark_length_by_anchor": {
+    "ALPHA_NL63": {
+      "n_unique_rbds": 2,
+      "min_length": 136,
+      "max_length": 138
+    },
+    "MERBECO_MERS": {
+      "n_unique_rbds": 45,
+      "min_length": 224,
+      "max_length": 259
+    },
+    "SARBECO_CLADE1A_SARS1": {
+      "n_unique_rbds": 33,
+      "min_length": 204,
+      "max_length": 222
+    },
+    "SARBECO_CLADE1B_SARS2": {
+      "n_unique_rbds": 7,
+      "min_length": 219,
+      "max_length": 223
+    }
+  },
+  "benchmark_by_representative_repository": {
+    "GenBank": 77,
+    "GenBase": 1,
+    "NGDC_GWH": 1,
+    "RefSeq": 8
+  },
+  "benchmark_by_earliest_publication_year": {
+    "2003": 1,
+    "2005": 2,
+    "2013": 2,
+    "2014": 2,
+    "2017": 2,
+    "2018": 1,
+    "2020": 25,
+    "2021": 3,
+    "2022": 11,
+    "2025": 38
+  },
+  "benchmark_binds_hACE2": {
+    "0": 32,
+    "1": 15,
+    "CONFLICT": 40
+  },
+  "benchmark_binds_hDPP4": {
+    "0": 67,
+    "1": 9,
+    "CONFLICT": 2,
+    "NA": 9
+  },
+  "benchmark_strict_binary_counts": {
+    "hACE2_binary_total": 47,
+    "hACE2_positive": 15,
+    "hACE2_negative": 32,
+    "hDPP4_binary_total": 76,
+    "hDPP4_positive": 9,
+    "hDPP4_negative": 67,
+    "both_receptors_binary": 36
+  },
+  "sars2_variant_count_in_benchmark": 0,
+  "gate2_checks": {
+    "gate2_1_100pct_binary_labels_have_traceable_human_wetlab_source": true,
+    "gate2_2_100pct_benchmark_sequences_have_public_accession_and_doi": true,
+    "gate2_3_100pct_benchmark_sequences_have_verified_clade_coordinates": true,
+    "gate2_4_zero_duplicate_rbds_in_benchmark_and_mapping_preserved": true,
+    "gate2_5_no_coerced_na_or_conflict_and_all_flagged_routed": true,
+    "gate2_6_actual_counts_exclusions_and_reviews_logged": true
+  },
+  "gate2_all_passed": true,
+  "processed_artifact_sha256": {
+    "data/processed/coronaviridae_rbd_benchmark_v1.1.csv": "8362a387fff79aba86376351b01ef0fcfd9c6c996da183a671e1987935c51a87",
+    "data/processed/coronaviridae_rbd_benchmark_v1.1.fasta": "d2e3408ab1b2ad01e3111b043de41cda073a9d0d1bb37b8c17ac678bcff991e4",
+    "data/processed/curation_log.csv": "f1002036631b454c30c8b99f10f97eb7667a4ed0330f1ce33339d9f4667effa6",
+    "data/processed/duplicate_mapping.csv": "0de99e3d5b90a45e77fd44661798c67a4373b79d3906e5a973d670f71e3d4637",
+    "data/processed/excluded_records.csv": "0eeb2ebf1f243d22b6420441edc9ce82fb9640ebfdd201e93ef79b88934a67f6",
+    "data/processed/review_records.csv": "171e07bcd6c7c643f577ef04eef1349d6bfed82b70e27f28297c7296e4d80fe4",
+    "data/processed/sequence_metadata.csv": "8ba1f8dc4dd480cee0044406f0c0354f02f5d39ed98469579bd14014bbc0f95b",
+    "data/processed/source_manifest.csv": "70865492e5ced3824dcd3073569215c9a4649d43ac36151b9771bd2c97fb541e",
+    "data/processed/wetlab_measurements.csv": "9c3329f4da67702ca5664cf28c2c363acb6a1da2b6c22fb3af6d186b2ebb638f"
+  }
+}

@@ -1,0 +1,15 @@
+2026-12-26 18:29:54,846 | INFO | Starting Checkpoint 4.3 frozen pLM extraction for 5 backbones across 87 RBDs (CUDA=True, GPU=NVIDIA GeForce GTX 1650 with Max-Q Design).
+2026-12-26 18:30:44,487 | INFO | Starting Checkpoint 4.3 frozen pLM extraction for 5 backbones across 87 RBDs (CUDA=True, GPU=NVIDIA GeForce GTX 1650 with Max-Q Design).
+2026-12-26 18:31:59,450 | WARNING | CUDA extraction fallback to CPU float32 for facebook/esm1b_t33_650M_UR50S due to: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434
+2026-12-26 18:33:25,710 | INFO | Starting Checkpoint 4.3 frozen pLM extraction for 5 backbones across 87 RBDs (CUDA=True, GPU=NVIDIA GeForce GTX 1650 with Max-Q Design).
+2026-12-26 18:36:44,384 | INFO | Starting Checkpoint 4.3 frozen pLM extraction for 1 backbones across 87 RBDs (CUDA=True, GPU=NVIDIA GeForce GTX 1650 with Max-Q Design).
+2026-12-26 18:38:28,389 | INFO | Extracted facebook/esm1b_t33_650M_UR50S          | cuda (float16) | shape=(87, 1280) | load=9.5s infer=94.0s | norm=[16.86, 17.38]
+2026-12-26 18:38:28,488 | INFO | Checkpoint 4.3 embedding extraction complete (1 backbones archived in data\embeddings).
+2026-12-26 18:38:53,484 | INFO | Starting Checkpoint 4.3 frozen pLM extraction for 5 backbones across 87 RBDs (CUDA=True, GPU=NVIDIA GeForce GTX 1650 with Max-Q Design).
+2026-12-26 18:38:53,490 | INFO | Reused verified existing archive: data\embeddings\esm1b_650m_rbd_v1.1.npz
+2026-12-26 18:42:36,463 | INFO | Extracted Rostlab/prot_t5_xl_half_uniref50-enc   | cuda (float16) | shape=(87, 1024) | load=90.8s infer=131.8s | norm=[1.38, 1.90]
+2026-12-26 18:42:54,062 | INFO | Extracted facebook/esm2_t6_8M_UR50D              | cuda (float32) | shape=(87, 320) | load=16.4s infer=1.0s | norm=[5.78, 5.93]
+2026-12-26 18:43:41,237 | INFO | Extracted facebook/esm2_t30_150M_UR50D           | cuda (float16) | shape=(87, 640) | load=23.1s infer=23.9s | norm=[7.57, 7.93]
+2026-12-26 18:46:32,677 | INFO | Extracted facebook/esm2_t33_650M_UR50D           | cuda (float16) | shape=(87, 1280) | load=76.6s infer=94.4s | norm=[9.55, 9.90]
+2026-12-26 18:46:32,780 | INFO | Checkpoint 4.3 embedding extraction complete (5 backbones archived in data\embeddings).

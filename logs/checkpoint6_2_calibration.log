@@ -1,0 +1,47 @@
+2026-12-26 23:39:59,948 | INFO | Verified SHA-256 digests of 14 locked Phase 2-5 input files.
+2026-12-26 23:39:59,959 | INFO | Starting in-fold calibration for 22 models x 79 locked folds (workers=6)...
+2026-12-26 23:42:41,797 | INFO | Verified SHA-256 digests of 14 locked Phase 2-5 input files.
+2026-12-26 23:42:41,807 | INFO | Starting in-fold calibration for 22 models x 79 locked folds (workers=6)...
+2026-12-26 23:54:03,904 | INFO | Verified SHA-256 digests of 14 locked Phase 2-5 input files.
+2026-12-26 23:54:03,926 | INFO | Starting in-fold calibration for 36 (model, seed) jobs across 79 locked folds (workers=6)...
+2026-12-27 00:06:39,047 | INFO | Verified SHA-256 digests of 14 locked Phase 2-5 input files.
+2026-12-27 00:06:39,061 | INFO | Starting in-fold calibration for 36 (model, seed) jobs across 79 locked folds (workers=3)...
+2026-12-27 00:12:53,865 | INFO | Job plm_esm1b_650m_mlp           seed=43 | rows=1147 | 370.04s
+2026-12-27 00:13:15,693 | INFO | Job plm_esm1b_650m_mlp           seed=44 | rows=1147 | 391.88s
+2026-12-27 00:13:45,174 | INFO | Job plm_esm1b_650m_mlp           seed=42 | rows=1147 | 421.37s
+2026-12-27 00:15:25,191 | INFO | Job plm_esm2_150m_mlp            seed=42 | rows=1147 | 151.32s
+2026-12-27 00:15:27,428 | INFO | Job plm_esm2_150m_mlp            seed=43 | rows=1147 | 131.72s
+2026-12-27 00:15:48,974 | INFO | Job plm_esm2_150m_mlp            seed=44 | rows=1147 | 123.80s
+2026-12-27 00:21:29,790 | INFO | Job plm_esm2_650m_mlp            seed=43 | rows=1147 | 362.32s
+2026-12-27 00:21:40,927 | INFO | Job plm_esm2_650m_mlp            seed=44 | rows=1147 | 351.92s
+2026-12-27 00:21:42,168 | INFO | Job plm_esm2_650m_mlp            seed=42 | rows=1147 | 376.95s
+2026-12-27 00:22:39,051 | INFO | Job plm_esm2_8m_mlp              seed=42 | rows=1147 | 69.23s
+2026-12-27 00:22:48,683 | INFO | Job plm_esm2_8m_mlp              seed=43 | rows=1147 | 67.45s
+2026-12-27 00:22:53,057 | INFO | Job plm_esm2_8m_mlp              seed=44 | rows=1147 | 70.87s
+2026-12-27 00:26:31,028 | INFO | Job plm_prott5_xl_u50_mlp        seed=42 | rows=1147 | 231.94s
+2026-12-27 00:27:10,019 | INFO | Job plm_prott5_xl_u50_mlp        seed=44 | rows=1147 | 256.93s
+2026-12-27 00:27:39,133 | INFO | Job plm_prott5_xl_u50_mlp        seed=43 | rows=1147 | 290.72s
+2026-12-27 00:28:00,793 | INFO | Job seq_physchem_rf              seed=42 | rows=1147 | 89.76s
+2026-12-27 00:28:11,591 | INFO | Job seq_physchem_xgb             seed=42 | rows=1147 | 10.79s
+2026-12-27 00:28:23,258 | INFO | Job seq_physchem_xgb             seed=43 | rows=1147 | 11.65s
+2026-12-27 00:28:27,688 | INFO | Job seq_physchem_rf              seed=43 | rows=1147 | 77.65s
+2026-12-27 00:28:29,802 | INFO | Job homology_blosum62_knn3       seed=42 | rows=1147 | 2.11s
+2026-12-27 00:28:31,482 | INFO | Job homology_blosum62_simkernel  seed=42 | rows=1147 | 1.68s
+2026-12-27 00:28:34,605 | INFO | Job seq_physchem_xgb             seed=44 | rows=1147 | 11.35s
+2026-12-27 00:28:35,603 | INFO | Job plm_esm1b_650m_logreg        seed=42 | rows=1147 | 4.12s
+2026-12-27 00:28:39,014 | INFO | Job plm_esm2_150m_logreg         seed=42 | rows=1147 | 3.40s
+2026-12-27 00:28:41,267 | INFO | Job plm_esm1b_650m_rbfsvm        seed=42 | rows=1147 | 6.66s
+2026-12-27 00:28:45,164 | INFO | Job plm_esm2_150m_rbfsvm         seed=42 | rows=1147 | 6.15s
+2026-12-27 00:28:45,348 | INFO | Job plm_esm2_650m_logreg         seed=42 | rows=1147 | 4.08s
+2026-12-27 00:28:48,596 | INFO | Job plm_esm2_8m_logreg           seed=42 | rows=1147 | 3.24s
+2026-12-27 00:28:50,499 | INFO | Job seq_physchem_rf              seed=44 | rows=1147 | 71.35s
+2026-12-27 00:28:52,460 | INFO | Job plm_esm2_650m_rbfsvm         seed=42 | rows=1147 | 7.29s
+2026-12-27 00:28:54,611 | INFO | Job plm_prott5_xl_u50_logreg     seed=42 | rows=1147 | 4.11s
+2026-12-27 00:28:54,734 | INFO | Job plm_esm2_8m_rbfsvm           seed=42 | rows=1147 | 6.13s
+2026-12-27 00:28:57,546 | INFO | Job seq_physchem_logreg          seed=42 | rows=1147 | 2.81s
+2026-12-27 00:28:59,084 | INFO | Job plm_prott5_xl_u50_rbfsvm     seed=42 | rows=1147 | 6.62s
+2026-12-27 00:29:00,096 | INFO | Job seq_kmer3_tfidf_logreg       seed=42 | rows=1147 | 5.48s
+2026-12-27 00:29:02,608 | INFO | Job seq_physchem_rbfsvm          seed=42 | rows=1147 | 5.06s
+2026-12-27 00:29:03,750 | INFO | Phase 4 continuity verified across 41292 rows: max |y_prob_uncal - phase4| = 0.000e+00
+2026-12-27 00:29:19,220 | INFO | Summarized 1848 pooled OOF calibration rows (+ 2000-rep bootstrap CI) in 15.47s.
+2026-12-27 00:29:19,529 | INFO | Checkpoint 6.2A complete in 1360.47s -> results\ablation\calibration_predictions_v1.1.csv, results\ablation\calibration_results_v1.1.csv

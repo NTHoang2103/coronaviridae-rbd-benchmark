@@ -1,0 +1,48 @@
+2026-12-26 17:41:08,457 | INFO | Checkpoint 3.2 independent split leakage audit complete (v1.1).
+2026-12-26 17:41:08,458 | INFO | Folds audited: 79 | Violations: 0 | Reproducible: True | ALL PASSED: True
+2026-12-26 17:41:08,458 | INFO |   clade_held_out/clade_anchor_loco/hACE2         | folds= 4 | max_id=0.7848 | mean_nn=0.4823 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:41:08,458 | INFO |   clade_held_out/hdpp4_merbeco_subclade/hDPP4    | folds= 2 | max_id=0.9870 | mean_nn=0.7026 | >=80%=30.3% | >=90%=18.6%
+2026-12-26 17:41:08,458 | INFO |   clade_held_out/hdpp4_non_merbeco_specificity/hDPP4 | folds= 1 | max_id=0.3087 | mean_nn=0.2709 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:41:08,458 | INFO |   random_stratified/random_5fold/hACE2           | folds=25 | max_id=0.9955 | mean_nn=0.8607 | >=80%=68.7% | >=90%=60.3%
+2026-12-26 17:41:08,458 | INFO |   random_stratified/random_5fold/hDPP4           | folds=25 | max_id=0.9958 | mean_nn=0.9142 | >=80%=85.7% | >=90%=76.8%
+2026-12-26 17:41:08,458 | INFO |   sequence_similarity/sim_50/hACE2               | folds= 3 | max_id=0.4310 | mean_nn=0.3414 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:41:08,458 | INFO |   sequence_similarity/sim_70/hACE2               | folds= 4 | max_id=0.6833 | mean_nn=0.5787 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:41:08,458 | INFO |   sequence_similarity/sim_70/hDPP4               | folds= 2 | max_id=0.6333 | mean_nn=0.4051 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:41:08,458 | INFO |   sequence_similarity/sim_80/hACE2               | folds= 5 | max_id=0.7848 | mean_nn=0.6895 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:41:08,458 | INFO |   sequence_similarity/sim_80/hDPP4               | folds= 4 | max_id=0.7917 | mean_nn=0.6744 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:41:08,458 | INFO |   temporal/temporal_cutoff_2020/hACE2            | folds= 1 | max_id=0.9913 | mean_nn=0.7252 | >=80%=41.7% | >=90%=25.0%
+2026-12-26 17:41:08,458 | INFO |   temporal/temporal_cutoff_2020/hDPP4            | folds= 1 | max_id=0.9913 | mean_nn=0.7095 | >=80%=40.9% | >=90%=22.7%
+2026-12-26 17:41:08,458 | INFO |   temporal/temporal_cutoff_2022/hACE2            | folds= 1 | max_id=0.9913 | mean_nn=0.6650 | >=80%=16.7% | >=90%=16.7%
+2026-12-26 17:41:08,459 | INFO |   temporal/temporal_cutoff_2022/hDPP4            | folds= 1 | max_id=0.9913 | mean_nn=0.8057 | >=80%=52.8% | >=90%=30.6%
+2026-12-26 17:43:07,514 | INFO | Checkpoint 3.2 independent split leakage audit complete (v1.1).
+2026-12-26 17:43:07,516 | INFO | Folds audited: 79 | Violations: 0 | Reproducible: True | ALL PASSED: True
+2026-12-26 17:43:07,516 | INFO |   clade_held_out/clade_anchor_loco/hACE2         | folds= 4 | max_id=0.7848 | mean_nn=0.4823 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:43:07,516 | INFO |   clade_held_out/hdpp4_merbeco_subclade/hDPP4    | folds= 2 | max_id=0.6333 | mean_nn=0.5493 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:43:07,516 | INFO |   clade_held_out/hdpp4_non_merbeco_specificity/hDPP4 | folds= 1 | max_id=0.3087 | mean_nn=0.2709 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:43:07,516 | INFO |   random_stratified/random_5fold/hACE2           | folds=25 | max_id=0.9955 | mean_nn=0.8607 | >=80%=68.7% | >=90%=60.3%
+2026-12-26 17:43:07,517 | INFO |   random_stratified/random_5fold/hDPP4           | folds=25 | max_id=0.9958 | mean_nn=0.9142 | >=80%=85.7% | >=90%=76.8%
+2026-12-26 17:43:07,517 | INFO |   sequence_similarity/sim_50/hACE2               | folds= 3 | max_id=0.4310 | mean_nn=0.3414 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:43:07,517 | INFO |   sequence_similarity/sim_70/hACE2               | folds= 4 | max_id=0.6833 | mean_nn=0.5787 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:43:07,517 | INFO |   sequence_similarity/sim_70/hDPP4               | folds= 2 | max_id=0.6333 | mean_nn=0.4051 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:43:07,517 | INFO |   sequence_similarity/sim_80/hACE2               | folds= 5 | max_id=0.7848 | mean_nn=0.6895 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:43:07,517 | INFO |   sequence_similarity/sim_80/hDPP4               | folds= 4 | max_id=0.7917 | mean_nn=0.6744 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:43:07,517 | INFO |   temporal/temporal_cutoff_2020/hACE2            | folds= 1 | max_id=0.9913 | mean_nn=0.7252 | >=80%=41.7% | >=90%=25.0%
+2026-12-26 17:43:07,517 | INFO |   temporal/temporal_cutoff_2020/hDPP4            | folds= 1 | max_id=0.9913 | mean_nn=0.7095 | >=80%=40.9% | >=90%=22.7%
+2026-12-26 17:43:07,517 | INFO |   temporal/temporal_cutoff_2022/hACE2            | folds= 1 | max_id=0.9913 | mean_nn=0.6650 | >=80%=16.7% | >=90%=16.7%
+2026-12-26 17:43:07,517 | INFO |   temporal/temporal_cutoff_2022/hDPP4            | folds= 1 | max_id=0.9913 | mean_nn=0.8057 | >=80%=52.8% | >=90%=30.6%
+2026-12-26 17:44:45,847 | INFO | Checkpoint 3.2 independent split leakage audit complete (v1.1).
+2026-12-26 17:44:45,847 | INFO | Folds audited: 79 | Violations: 0 | Reproducible: True | ALL PASSED: True
+2026-12-26 17:44:45,847 | INFO |   clade_held_out/clade_anchor_loco/hACE2         | folds= 4 | max_id=0.7848 | mean_nn=0.4823 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:44:45,847 | INFO |   clade_held_out/hdpp4_merbeco_subclade/hDPP4    | folds= 2 | max_id=0.6333 | mean_nn=0.5493 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:44:45,847 | INFO |   clade_held_out/hdpp4_non_merbeco_specificity/hDPP4 | folds= 1 | max_id=0.3087 | mean_nn=0.2709 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:44:45,847 | INFO |   random_stratified/random_5fold/hACE2           | folds=25 | max_id=0.9955 | mean_nn=0.8607 | >=80%=68.7% | >=90%=60.3%
+2026-12-26 17:44:45,847 | INFO |   random_stratified/random_5fold/hDPP4           | folds=25 | max_id=0.9958 | mean_nn=0.9142 | >=80%=85.7% | >=90%=76.8%
+2026-12-26 17:44:45,847 | INFO |   sequence_similarity/sim_50/hACE2               | folds= 3 | max_id=0.4310 | mean_nn=0.3414 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:44:45,847 | INFO |   sequence_similarity/sim_70/hACE2               | folds= 4 | max_id=0.6833 | mean_nn=0.5787 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:44:45,847 | INFO |   sequence_similarity/sim_70/hDPP4               | folds= 2 | max_id=0.6333 | mean_nn=0.4051 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:44:45,848 | INFO |   sequence_similarity/sim_80/hACE2               | folds= 5 | max_id=0.7848 | mean_nn=0.6895 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:44:45,848 | INFO |   sequence_similarity/sim_80/hDPP4               | folds= 4 | max_id=0.7917 | mean_nn=0.6744 | >=80%=0.0% | >=90%=0.0%
+2026-12-26 17:44:45,848 | INFO |   temporal/temporal_cutoff_2020/hACE2            | folds= 1 | max_id=0.9913 | mean_nn=0.7252 | >=80%=41.7% | >=90%=25.0%
+2026-12-26 17:44:45,848 | INFO |   temporal/temporal_cutoff_2020/hDPP4            | folds= 1 | max_id=0.9913 | mean_nn=0.7095 | >=80%=40.9% | >=90%=22.7%
+2026-12-26 17:44:45,848 | INFO |   temporal/temporal_cutoff_2022/hACE2            | folds= 1 | max_id=0.9913 | mean_nn=0.6650 | >=80%=16.7% | >=90%=16.7%
+2026-12-26 17:44:45,848 | INFO |   temporal/temporal_cutoff_2022/hDPP4            | folds= 1 | max_id=0.9913 | mean_nn=0.8057 | >=80%=52.8% | >=90%=30.6%

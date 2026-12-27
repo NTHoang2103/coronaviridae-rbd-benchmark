@@ -1,0 +1,64 @@
+{
+  "dataset_version": "v1.1",
+  "checkpoint": "6.4_phase6_consolidation_and_gate4",
+  "executed_utc": "2026-12-26T17:31:01.534488+00:00",
+  "environment": {
+    "python": "3.11.4",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "scikit_learn": "1.7.2"
+  },
+  "compliance": {
+    "dec02_retrospective_methodology_only_no_sequence_optimization_or_screening": true,
+    "dec07_strict_consensus_preserved_conflicts_diagnostic_only": true,
+    "dec09_deduplication_preserved_naive_simulation_only": true,
+    "dec12_neutral_observational_terminology_no_causal_leakage_claim": true,
+    "zero_preprocessing_and_calibration_leakage": true
+  },
+  "row_counts": {
+    "ablation_results_csv": 9581,
+    "calibration_results_csv": 1848,
+    "abstention_risk_coverage_csv": 10584,
+    "sensitivity_ablations_csv": 677,
+    "ablation_statistical_tests_csv": 763,
+    "significant_tests_fdr_lt_005_family": 189
+  },
+  "config_sha256": "0947e6727e59f1d92e89543f1ec87efc5e80afd9623ed46f60eb9a3bd56ea621",
+  "verified_phase2_5_input_sha256": {
+    "src/benchmark/config_v1.1.yaml": "6c056e8182c7dc0eec3f371ef23c3c2032a95ad99b8d85c69cb1954caec385f5",
+    "data/processed/coronaviridae_rbd_benchmark_v1.1.csv": "8362a387fff79aba86376351b01ef0fcfd9c6c996da183a671e1987935c51a87",
+    "data/processed/duplicate_mapping.csv": "0de99e3d5b90a45e77fd44661798c67a4373b79d3906e5a973d670f71e3d4637",
+    "data/intermediate/reconciled_labels_v1.1.csv": "91d6486bcfd8a4ad3886e46be574df6673f07fd328a5a449c4958c2509b0d658",
+    "data/splits/pairwise_identity_v1.1.csv": "edb1be9b01bfe78f4e3f066f4518ed700125da0d1f86ef3fbabfa97af29f88ff",
+    "data/splits/similarity_clusters_v1.1.csv": "06c2ffd012a227d3356f5c5ba2f821e8f19c8c428b5e75e5f6a026d80830a90b",
+    "data/splits/exposure_proxy_v1.1.csv": "2bd7a76a5a96ecd0293286332018c41ad189828b7ffb60a23b928b196194e653",
+    "data/embeddings/embeddings_manifest_v1.1.json": "78fef0670eac327b7d597c6090f269211502d435d3a320f9424ca44272a77929",
+    "results/benchmark_predictions_v1.1.csv": "5494dc3f6dfe855e65db20238286a51cfa571c79d90da48bfc7558a0b06f6886",
+    "results/benchmark_oof_summary_v1.1.csv": "27a21007812363ebaa2cde0a80231304e8abe57bb8b872b58aceb11654d1c4c4",
+    "data/splits/splits_random_stratified_v1.1.csv": "245a850f8646c1922093db03a28697fac103f339bb6443f4f2f9c030bccffe31",
+    "data/splits/splits_sequence_similarity_v1.1.csv": "f1dce393e02cacebb801550b955b976fb1bc9048ff1e1d3e53a625151737188d",
+    "data/splits/splits_temporal_v1.1.csv": "4e048cc057c1fcafed239fde23c9f827234d241fc67ee2d8b39287e4cc583327",
+    "data/splits/splits_clade_held_out_v1.1.csv": "1acd84abcfee051fb7f83fb1df894cb2c5099a4848b102f0e8daf8da31e5f124"
+  },
+  "code_sha256": {
+    "src/ablation/config_phase6_v1.1.yaml": "0947e6727e59f1d92e89543f1ec87efc5e80afd9623ed46f60eb9a3bd56ea621",
+    "src/ablation/common.py": "6a9473b5d9fb4bbefe6ee5da0f727fa253a82f03da9a1089370d4298e602fd98",
+    "src/ablation/calibration.py": "943a0c4074c48877a7beca28153fe7a9b11850c9516aaea260456575585b71ea",
+    "src/ablation/uncertainty_abstention.py": "3383bcccec180883f8a6fcee84caede42785e406b9c3cb426a7b9eab9c275666",
+    "src/ablation/sensitivity_and_ablations.py": "f786b9e4c476afa9e3bc909202114f486ccf839f4267d52c87fcfa587ac81471",
+    "src/ablation/consolidate_and_plot.py": "78d9df8f550bee44ca824aefce2aed2bf5ac04ad6c55e4082fa54e53dad27d2a"
+  },
+  "output_artifact_sha256": {
+    "results/ablation_results.csv": "7c34463dfa1caccc47bdbba84da9ce202bfe2ffbde30461a07d52f8689edf98d",
+    "results/ablation/calibration_predictions_v1.1.csv": "fafc159e5fe2612e782507d003c384ea1f79061102a2f3a2695c2fb0a3fd3330",
+    "results/ablation/calibration_results_v1.1.csv": "9d0a72603267324bfaafa8e2d8611fe03968091a65f5585afb15315ea2865462",
+    "results/ablation/abstention_risk_coverage_v1.1.csv": "fb87f044c2199f60d889d64014ffa9f827c56696f02a46536a2932c3a47da6c8",
+    "results/ablation/sensitivity_ablations_v1.1.csv": "0db8b31e181e49994a6d6643ebe0f6cbfd8ded2273c7830f6bd74e71a27e5ef8",
+    "results/ablation/ablation_structural_diagnostics_v1.1.json": "0078a355f18ebbef329b52e8925ced0ece34ca54df907dd7943b62f9d5489fcb",
+    "results/ablation/ablation_statistical_tests_v1.1.csv": "202c8e126ab380c560426262b82df10eda0113c35b958e018fae6ad8c6bf6c6e",
+    "results/figures/fig5_calibration_and_abstention_v1.1.png": "e1179f6dd92d0919a094a8877e9c71c22218b88dff38c81382da034ef911590b",
+    "results/figures/fig5_calibration_and_abstention_v1.1.pdf": "d6aa299848507b9c8dacb106e87f32e98655d1a7284fa4fc0dc2389485eaad87",
+    "results/figures/fig6_sensitivity_and_ablations_v1.1.png": "5a4539b407307c09813892dfe0127a78bfcf50d9ca0e94db491189e59033b00a",
+    "results/figures/fig6_sensitivity_and_ablations_v1.1.pdf": "313d82760ce7a4094c26bc489ff40177e919d41322492f7fad45a5b1e7a791dc"
+  }
+}

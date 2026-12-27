@@ -1,0 +1,6 @@
+2026-12-26 17:17:26,755 | INFO | Checkpoint 2.3 extraction & coordinate mapping complete (v1.1).
+2026-12-26 17:17:26,756 | INFO | Sequences: 177 (unique verified RBDs: 89) | Measurements: 449 | Excluded(stage1): 100
+2026-12-26 17:17:26,756 | INFO | mapping_status: {'ALIGNED_VERIFIED': 138, 'EXACT': 24, 'REVIEW': 15}
+2026-12-26 17:17:26,756 | INFO | record_status: {'ACCEPTED': 161, 'QUARANTINED': 2, 'REVIEW': 14}
+2026-12-26 17:17:26,756 | INFO | measurements_by_receptor: {'hACE2': 268, 'hDPP4': 181}
+2026-12-26 17:17:26,756 | INFO | measurements_by_call: {'0': 291, '1': 132, 'NA': 4, 'WEAK': 22}

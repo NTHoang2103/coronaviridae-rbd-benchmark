@@ -1,0 +1,2 @@
+2026-12-26 17:17:27,294 | INFO | Loaded 4 DEC-08 Reference Anchor Spike sequences from data\raw
+2026-12-26 17:17:30,150 | INFO | Validated 177 sequence records -> data\intermediate\validated_coordinates_v1.1.csv | mapping_status counts: {'ALIGNED_VERIFIED': 138, 'EXACT': 24, 'REVIEW': 15}
