@@ -1,6 +1,7 @@
 # Retrospective Evaluation of Generalization, Data Leakage, Calibration, and Selective Abstention on *Coronaviridae* Spike RBD–Human Receptor Benchmarks (`v1.1`)
 
 [![Dataset Version](https://img.shields.io/badge/dataset-v1.1-blue.svg)](data/processed/dataset_card.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25675957.svg)](https://doi.org/10.5281/zenodo.25675957)
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Curated%20Metadata-CC%20BY%204.0-lightgrey.svg)](DATA_LICENSE.md)
 [![DOME Compliant](https://img.shields.io/badge/Reporting-DOME%20Compliant-teal.svg)](manuscript/supplementary_information_v1.md)
@@ -90,4 +91,5 @@ See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the exact command sequence to r
 - **ORCID:** https://orcid.org/0009-0004-2113-9607
 - **Correspondence:** `2351267263@e.tlu.edu.vn`
 - **Repository:** https://github.com/NTHoang2103/coronaviridae-rbd-benchmark
+- **Archival DOI (Zenodo `v1.1.0`):** https://doi.org/10.5281/zenodo.25675957 *(Concept DOI: https://doi.org/10.5281/zenodo.25675956)*
 - **Citation:** See [CITATION.cff](CITATION.cff) (or click GitHub's *Cite this repository* button).

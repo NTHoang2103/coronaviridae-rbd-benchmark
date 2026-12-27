@@ -1,6 +1,6 @@
 {
   "dataset_version": "v1.1",
-  "generated_utc": "2026-12-27T04:11:06.887556+00:00",
+  "generated_utc": "2026-12-27T04:30:10.679133+00:00",
   "environment": {
     "python": "3.11.4",
     "platform": "Windows-10-10.0.26300-SP0"
@@ -24,7 +24,7 @@
     "dec02_retrospective_only_notice_present": true
   },
   "shareable_file_count": 181,
-  "shareable_total_bytes": 44392420,
+  "shareable_total_bytes": 44392771,
   "shareable_files": {
     ".gitignore": {
       "size_bytes": 400,
@@ -39,8 +39,8 @@
       "sha256": "a7c74369a8be5edc41574f95e176837987b42550723eb27e8d2a3d3a2f04f7c6"
     },
     "README.md": {
-      "size_bytes": 8519,
-      "sha256": "34267cb08b0d1860c35acc0a3e6b672313e7e9f58d556e816789f597446f41da"
+      "size_bytes": 8762,
+      "sha256": "8b8bc9d6651395be29803b7c6982f0c2618123cfe2c0eb4a97458f20fdcb4f39"
     },
     "REPRODUCIBILITY.md": {
       "size_bytes": 7332,
@@ -215,12 +215,12 @@
       "sha256": "37e18553c90f7d2d22f0c4bc40ac281e62d2020a56b169d775639df8be3c34ec"
     },
     "manuscript/cover_letter_v1.md": {
-      "size_bytes": 6908,
-      "sha256": "6a9ee06c5a1176074925a3202dfd0de13d887f8e5ff7abbe7543665edea633ee"
+      "size_bytes": 6897,
+      "sha256": "6cabee975643d0d7753e427c51195ce7a33d4c74d08f26022985d31462e37a87"
     },
     "manuscript/declarations_and_availability_v1.md": {
-      "size_bytes": 7691,
-      "sha256": "9283690e92909c6f7196e813284aa01aaf52d4a3259517851cd137cc5b6567af"
+      "size_bytes": 7726,
+      "sha256": "95278f4213ace77811af2589503973a3b33e67d30869dcfa6e29fefab0091668"
     },
     "manuscript/internal_peer_review_v1.1.md": {
       "size_bytes": 21858,
@@ -231,8 +231,8 @@
       "sha256": "d62a959e4617801d6dd432c96c647935df90d3a2d8b4eba7e3afc6413b57fa40"
     },
     "manuscript/manuscript_final_v1.md": {
-      "size_bytes": 55242,
-      "sha256": "1bdecd3e24c89818e31f5341bbd577610ac2019aa32fe439d63b375160f92352"
+      "size_bytes": 55326,
+      "sha256": "774bd9038754ff20ba9fd961603fdad5474258fb01a1bb3c9db1ef0bbfaf2592"
     },
     "manuscript/manuscript_v1.md": {
       "size_bytes": 46987,
